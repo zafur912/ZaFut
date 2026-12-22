@@ -1,0 +1,18 @@
+name: actualizar
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: pages
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 fetch.py && cp index.html site/
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: site }
+      - uses: actions/deploy-pages@v4
