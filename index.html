@@ -68,7 +68,7 @@ $("#menu").open=matchMedia("(min-width:801px)").matches;
 const equipo=(t,antes)=>{const n=esc(t.short_name||t.name), i=`<img alt="" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1" onerror="this.remove()">`;return `<span>${antes?n+i:i+n}</span>`};
 const img=t=>`<img alt="" title="${esc(t.name)}" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1">`;
 const fila=g=>{const e=g.status?.enum;return `<div class="p ${e===2?"vivo":""}">${equipo(g.teams[0],true)}<div class="m">${g.scores?g.scores.join(" - "):"vs"}<small>${esc(e===2?g.game_time_to_display:g.start_time)}</small></div>${equipo(g.teams[1])}</div>`};
-const tabla=(nombre,t)=>`<h2>${esc(nombre)}</h2><div class="scroll"><table><tr><th>#</th><th></th>${t.columns.map(c=>`<th>${esc(c.title)}</th>`).join("")}</tr>${t.rows.map(r=>{const o=r.entity.object;return `<tr><td style="border-left:5px solid ${esc(r.destination_color||"transparent")}">${r.num}</td><td class="n">${img(o.team||o)}${esc(o.name)}</td>${r.values.map(v=>`<td>${esc(v.value)}</td>`).join("")}</tr>`}).join("")}</table></div>`;
+const tabla=(nombre,t)=>`<h2>${esc(nombre)}</h2><div class="scroll"><table><tr><th>#</th><th></th>${(t.columns||[]).map(c=>`<th>${esc(c.title)}</th>`).join("")}</tr>${(t.rows||[]).map(r=>{const o=r.entity?.object||{};return `<tr><td style="border-left:5px solid ${esc(r.destination_color||"transparent")}">${r.num}</td><td class="n">${img(o.team||o)}${esc(o.name)}</td>${(r.values||[]).map(v=>`<td>${esc(v.value)}</td>`).join("")}</tr>`}).join("")}</table></div>`;
 const RONDAS=[/64/,/32/,/16|dieciseis/i,/octavos|8vos/i,/cuartos|4tos/i,/semi/i,/tercer|3er|3[º°]/i,/\bfinal\b/i];
 const ronda=n=>/fecha/i.test(n)?-1:RONDAS.findIndex(r=>r.test(n));
 function llaves(games){
@@ -83,21 +83,41 @@ async function verLiga(){
   const id=liga;
   try{const r=await fetch(`liga/${id}.json?${Date.now()}`);if(!r.ok)throw 0;cache=await r.json()}catch{$("#detalle").innerHTML="<p>Todavía no hay datos de este torneo.</p>";return}
   if(id!==liga)return;
-  const d=cache, etapas=(d.games?.filters||[]).filter(f=>f.key!=="latest"), grupos=(d.tables_groups||[]).flatMap(g=>g.tables.map(t=>({...t,titulo:`${g.name} ${t.name}`})));
-  const todos=etapas.flatMap(f=>f.games||[]), cuadro=etapas.filter(f=>ronda(f.name)>=0).sort((a,b)=>ronda(a.name)-ronda(b.name));
-  const final=cuadro.find(f=>ronda(f.name)===7);
-  let campeon=final&&llaves(final.games||[])[0]?.ganador, rotulo="Campeón";
-  if(!final&&grupos.length===1){campeon=grupos[0].table.rows[0]?.entity.object;if(!todos.length||todos.some(g=>g.status?.enum!==3))rotulo="Puntero"}
-  const zonas={};
-  for(const {table:t} of grupos)for(const z of t.destinations||[])(zonas[z.name]??=[]).push(...t.rows.filter(r=>r.destination_color===z.color).map(r=>r.entity.object));
-  const equipos=new Map([...todos.flatMap(g=>g.teams),...grupos.flatMap(g=>g.table.rows.map(r=>r.entity.object))].map(t=>[t.id,t]));
+  try{armarLiga(cache)}
+  catch(e){console.error(e);$("#detalle").innerHTML=`<p>Error al mostrar el torneo: ${esc(e.message)}</p>`}
+}
+function seguro(nombre,armar){
+  try{return armar()}
+  catch(e){console.error(nombre,e);return `<p>No se pudo mostrar ${nombre}: ${esc(e.message)}</p>`}
+}
+function armarLiga(d){
+  const etapas=(d.games?.filters||[]).filter(f=>f.key!=="latest").map(f=>({...f,games:(f.games||[]).filter(g=>g.teams?.length===2)}));
+  const grupos=(d.tables_groups||[]).flatMap(g=>(g.tables||[]).filter(t=>t.table?.rows).map(t=>({...t,titulo:`${g.name||""} ${t.name||""}`})));
+  const todos=etapas.flatMap(f=>f.games), cuadro=etapas.filter(f=>ronda(f.name)>=0).sort((a,b)=>ronda(a.name)-ronda(b.name));
   if(!etapas.some(f=>f.key===fecha))fecha=(etapas.find(f=>f.selected)||etapas.at(-1))?.key;
-  $("#detalle").innerHTML=`<h2>${esc(d.league?.name)}</h2><div class="tira"><div><h3>${rotulo}</h3>${campeon?img(campeon)+esc(campeon.name):"Por definirse"}</div>${Object.entries(zonas).map(([n,ts])=>`<div><h3>${esc(n)}</h3>${ts.map(img).join("")}</div>`).join("")}</div>`
-  +(cuadro.length?`<h2>Cuadro</h2><div class="cuadro">${cuadro.map(f=>`<div class="ronda"><h3>${esc(f.name)}</h3>${llaves(f.games||[]).map(c=>`<div class="c">${c.t.map(t=>`<div class="${c.ganador?.id===t.id?"gana":""}"><span>${img(t)}${esc(t.short_name||t.name)}</span><span>${(c.idas[t.id]||[]).join(" ")}</span></div>`).join("")}</div>`).join("")}</div>`).join("")}</div>`:"")
-  +grupos.map(g=>tabla(g.titulo,g.table)).join("")
-  +(etapas.length?`<h2>Partidos</h2><select id="fecha" aria-label="Elegir fecha o ronda">${etapas.map(f=>`<option value="${esc(f.key)}" ${f.key===fecha?"selected":""}>${esc(f.name)}</option>`).join("")}</select>${(etapas.find(f=>f.key===fecha).games||[]).map(fila).join("")}`:"")
-  +(d.players_statistics?.tables||[]).map(t=>tabla(t.name,t.table)).join("")
-  +`<h2>Equipos</h2><div class="tira">${[...equipos.values()].map(t=>`<div>${img(t)}${esc(t.name)}</div>`).join("")}</div>`;
+
+  const resumen=()=>{
+    const final=cuadro.find(f=>ronda(f.name)===7);
+    let campeon=final&&llaves(final.games)[0]?.ganador, rotulo="Campeón";
+    if(!final&&grupos.length===1){campeon=grupos[0].table.rows[0]?.entity?.object;if(!todos.length||todos.some(g=>g.status?.enum!==3))rotulo="Puntero"}
+    const zonas={};
+    for(const {table:t} of grupos)for(const z of t.destinations||[])(zonas[z.name]??=[]).push(...t.rows.filter(r=>r.destination_color===z.color).map(r=>r.entity?.object).filter(Boolean));
+    return `<div class="tira"><div><h3>${rotulo}</h3>${campeon?img(campeon)+esc(campeon.name):"Por definirse"}</div>${Object.entries(zonas).map(([n,ts])=>`<div><h3>${esc(n)}</h3>${ts.map(img).join("")}</div>`).join("")}</div>`;
+  };
+  const llave=()=>cuadro.length?`<h2>Cuadro</h2><div class="cuadro">${cuadro.map(f=>`<div class="ronda"><h3>${esc(f.name)}</h3>${llaves(f.games).map(c=>`<div class="c">${c.t.map(t=>`<div class="${c.ganador?.id===t.id?"gana":""}"><span>${img(t)}${esc(t.short_name||t.name)}</span><span>${(c.idas[t.id]||[]).join(" ")}</span></div>`).join("")}</div>`).join("")}</div>`).join("")}</div>`:"";
+  const partidos=()=>etapas.length?`<h2>Partidos</h2><select id="fecha" aria-label="Elegir fecha o ronda">${etapas.map(f=>`<option value="${esc(f.key)}" ${f.key===fecha?"selected":""}>${esc(f.name)}</option>`).join("")}</select>${etapas.find(f=>f.key===fecha).games.map(fila).join("")}`:"";
+  const equipos=()=>{
+    const m=new Map([...todos.flatMap(g=>g.teams),...grupos.flatMap(g=>g.table.rows.map(r=>r.entity?.object).filter(Boolean))].map(t=>[t.id,t]));
+    return `<h2>Equipos</h2><div class="tira">${[...m.values()].map(t=>`<div>${img(t)}${esc(t.name)}</div>`).join("")}</div>`;
+  };
+
+  $("#detalle").innerHTML=`<h2>${esc(d.league?.name)}</h2>`
+  +seguro("el resumen",resumen)
+  +seguro("el cuadro",llave)
+  +seguro("las posiciones",()=>grupos.map(g=>tabla(g.titulo,g.table)).join(""))
+  +seguro("los partidos",partidos)
+  +seguro("las estadísticas",()=>(d.players_statistics?.tables||[]).map(t=>tabla(t.name,t.table||t)).join(""))
+  +seguro("los equipos",equipos);
   if($("#fecha"))$("#fecha").onchange=e=>{fecha=e.target.value;verLiga()};
 }
 function pintar(){
