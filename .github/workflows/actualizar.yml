@@ -13,8 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/cache@v4
-        with: { path: cache, key: "datos-${{ github.run_id }}", restore-keys: datos- }
-      - run: python3 fetch.py && cp index.html site/
+        with:
+          path: cache
+          key: "zafut-v2-${{ github.run_id }}"
+          restore-keys: zafut-v2-
+      - run: python3 fetch.py
       - uses: actions/upload-pages-artifact@v4
         with: { path: site }
       - uses: actions/deploy-pages@v4
