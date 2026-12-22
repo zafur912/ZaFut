@@ -8,7 +8,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--fondo);color:var(--tinta);font:400 16px/1.4 Barlow,system-ui,sans-serif}
 header{background:var(--verde);color:#fff;border-bottom:5px solid var(--oro);padding:24px 16px 14px}
-header>*,main{max-width:1020px;margin-inline:auto}
+header>*{max-width:1320px;margin-inline:auto}main{min-width:0;width:100%;margin-inline:auto}
 h1{font:700 3.2rem/1 "Barlow Condensed",sans-serif;margin-block:0 12px}
 [hidden]{display:none!important}
 nav{display:flex;gap:6px;flex-wrap:wrap}
@@ -24,7 +24,7 @@ h2{font:700 1.5rem "Barlow Condensed",sans-serif;margin:22px 0 6px}
 .m small{display:block;font:400 .75rem Barlow,sans-serif;color:var(--suave)}
 .vivo{box-shadow:inset 5px 0 var(--oro)}
 #estado{color:var(--suave);font-size:.85rem}
-.cuerpo{max-width:1044px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:start}
+.cuerpo{max-width:1380px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:start}
 aside{padding:12px}
 summary{font:700 1.4rem "Barlow Condensed",sans-serif;cursor:pointer}
 aside h3{font-size:.95rem;color:var(--suave);margin:16px 0 4px}
@@ -37,7 +37,11 @@ aside button[aria-pressed=true]{background:var(--verde);color:#fff}
 th,td{padding:6px;text-align:center;border-bottom:1px solid var(--fondo)}td.n{text-align:left;white-space:nowrap}td img,.c img{width:20px;height:20px;object-fit:contain;vertical-align:middle;margin-right:6px}
 .cuadro{display:flex;gap:14px;overflow-x:auto}.ronda{display:flex;flex-direction:column;justify-content:space-around;gap:10px;min-width:190px}.ronda h3{text-align:center;margin:0}
 .c{background:var(--carta);border:2px solid var(--verde);border-radius:8px;padding:6px 8px}.c div{display:flex;justify-content:space-between;gap:8px}.gana{font-weight:700}
-select{font:inherit;padding:6px;margin-bottom:8px}
+select{font:inherit;padding:6px;margin-bottom:8px;max-width:100%}
+button{cursor:pointer}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.liga-layout{display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px;align-items:start}.liga-menu{display:flex;flex-direction:column;gap:5px;position:sticky;top:12px;background:var(--carta);padding:9px;border-radius:8px}.liga-menu button{color:var(--tinta);border:0;text-align:left;font-size:.92rem;padding:10px 9px}.liga-menu button[aria-pressed=true]{color:white;background:var(--verde)}.liga-panel{min-width:0}.liga-panel>h2:first-child{margin-top:0}.campeon{font-size:1.14rem;font-weight:600;color:var(--tinta);display:flex;align-items:center;gap:6px}.tira h3{color:var(--suave)}.campeon img{margin:0}.hist-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px;align-items:start}.hist-lado{min-width:0}.hist-lado h2:first-child{margin-top:0}.hist-lado h3{margin:8px 0}.historial td,.historial th{text-align:left}.historial td:last-child,.ranking td:last-child,.ranking th:last-child{text-align:right}.historial td:last-child{text-align:left}.copas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px}.copa{background:var(--carta);border-top:3px solid var(--oro);padding:12px;border-radius:6px}.copa h3{font-size:1rem;margin:0 0 4px}.copa small,.nota{color:var(--suave);font-size:.86rem}.copa strong{display:block;font-size:1.08rem;color:var(--tinta);margin-top:5px}.pts{font-weight:700}.nota{margin:6px 0 12px}.aviso{background:var(--carta);border-left:4px solid var(--oro);padding:10px 12px;border-radius:4px}.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}.stats-grid>div{min-width:0}.stats-grid h2{font-size:1.2rem}.tira>div{max-width:100%}.tira img{vertical-align:middle}.p>span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:1050px){.hist-layout{grid-template-columns:1fr}.cuerpo{grid-template-columns:minmax(0,1fr) 205px}.liga-layout{grid-template-columns:145px minmax(0,1fr)}}
+@media(max-width:800px){.cuerpo{grid-template-columns:1fr}.liga-layout{grid-template-columns:1fr}.liga-menu{position:static;flex-direction:row;flex-wrap:wrap}.liga-menu button{flex:1 1 130px}.hist-layout{grid-template-columns:1fr}}
 </style></head><body>
 <header><h1><a href="#" style="color:inherit;text-decoration:none">ZaFut</a></h1><nav>
 <button data-d="ayer">Ayer</button><button data-d="hoy">Hoy</button><button data-d="mañana">Mañana</button><button id="vivo">En vivo</button>
@@ -48,7 +52,7 @@ select{font:inherit;padding:6px;margin-bottom:8px}
 <aside><details id="menu"><summary>Ligas y copas</summary><div id="ligas"></div></details></aside></div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
-let datos, dia="hoy", soloVivo=false, liga="";
+let datos, dia="hoy", soloVivo=false, liga="", vista="estadisticas", historial=null, respaldo=null;
 const PAISES={
 Argentina:"Liga Profesional:hc,Primera Nacional:ebj,Copa Argentina:gea,Primera B Metro:fahh,Federal A:fahi,Primera C:ffjb",
 Internacional:"Copa Libertadores:bac,Copa Sudamericana:dij,Champions League:fhc,Europa League:fhd,Conference League:hgif,Copa Intercontinental:icgi,Mundial de Clubes:fajg,Concacaf Champions:bhb",
@@ -66,9 +70,28 @@ Selecciones:"Mundial:fjda,Copa América:fjf,Eurocopa:gdbg,Nations League:habg,El
 $("#ligas").innerHTML='<button data-l="">Todas</button>'+Object.entries(PAISES).map(([p,s])=>`<h3>${p}</h3>`+s.split(",").map(x=>{const [n,id]=x.split(":");return `<button data-l="${id}">${n}</button>`}).join("")).join("");
 $("#menu").open=matchMedia("(min-width:801px)").matches;
 const equipo=(t,antes)=>{const n=esc(t.short_name||t.name), i=`<img alt="" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1" onerror="this.remove()">`;return `<span>${antes?n+i:i+n}</span>`};
-const img=t=>`<img alt="" title="${esc(t.name)}" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1">`;
+const img=t=>t?.id?`<img alt="" title="${esc(t.name)}" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1" onerror="this.remove()">`:"";
 const fila=g=>{const e=g.status?.enum;return `<div class="p ${e===2?"vivo":""}">${equipo(g.teams[0],true)}<div class="m">${g.scores?g.scores.join(" - "):"vs"}<small>${esc(e===2?g.game_time_to_display:g.start_time)}</small></div>${equipo(g.teams[1])}</div>`};
-const tabla=(nombre,t)=>`<h2>${esc(nombre)}</h2><div class="scroll"><table><tr><th>#</th><th></th>${(t.columns||[]).map(c=>`<th>${esc(c.title)}</th>`).join("")}</tr>${(t.rows||[]).map(r=>{const o=r.entity?.object||{};return `<tr><td style="border-left:5px solid ${esc(r.destination_color||"transparent")}">${r.num}</td><td class="n">${img(o.team||o)}${esc(o.name)}</td>${(r.values||[]).map(v=>`<td>${esc(v.value)}</td>`).join("")}</tr>`}).join("")}</table></div>`;
+const normal=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const claves={pts:"Points",pt:"Points",puntos:"Points",points:"Points",pj:"GamePlayed",j:"GamePlayed",mp:"GamePlayed",partidos:"GamePlayed",jugados:"GamePlayed",played:"GamePlayed",pg:"GamesWon",g:"GamesWon",w:"GamesWon",ganados:"GamesWon",wins:"GamesWon",pe:"GamesEven",e:"GamesEven",d:"GamesEven",empatados:"GamesEven",draws:"GamesEven",pp:"GamesLost",p:"GamesLost",l:"GamesLost",perdidos:"GamesLost",losses:"GamesLost",gfgc:"Goals",gfga:"Goals",goles:"Goals",goals:"Goals",dg:"Ratio",dif:"Ratio",gd:"Ratio",diferencia:"Ratio",ratio:"Ratio"};
+function valorCelda(v){if(v==null)return "—";if(typeof v!=="object")return v;return v.value??v.text??v.display_value??"—"}
+function valorColumna(c,r,i){const vs=r.values||[];const key=c.key??c.id??c.field;const alias=claves[normal(c.title??c.name)];const ks=[key,alias].filter(x=>x!=null).map(normal);const keyed=Array.isArray(vs)&&vs.some(v=>v&&typeof v==="object"&&v.key!=null);if(Array.isArray(vs)){const found=vs.find(v=>v&&ks.includes(normal(v.key)));if(found!==undefined)return valorCelda(found);if(keyed&&ks.length)return "—";return valorCelda(vs[i])}for(const k of Object.keys(vs))if(ks.includes(normal(k)))return valorCelda(vs[k]);return "—"}
+function tabla(nombre,t,{limite=Infinity,posiciones=false}={}){const cols=t.columns||[];const rows=(t.rows||[]).slice(0,limite);if(!rows.length)return `<h2>${esc(nombre)}</h2><p class="nota">Sin datos disponibles.</p>`;const esPuntos=c=>normal(c.key??claves[normal(c.title??c.name)])==="points";return `<h2>${esc(nombre)}</h2><div class="scroll"><table><thead><tr><th>#</th><th>${posiciones?"Equipo":"Jugador / equipo"}</th>${cols.map(c=>`<th class="${esPuntos(c)?"pts":""}">${esc(c.title??c.name??c.key)}</th>`).join("")}</tr></thead><tbody>${rows.map((r,i)=>{const o=r.entity?.object||r.team||{}, team=o.team||o, player=o.player||o;const color=/^#[0-9a-f]{3,8}$/i.test(r.destination_color||"")?r.destination_color:"transparent";const name=player.name||player.short_name||team.name||team.short_name||"—";return `<tr><td style="border-left:5px solid ${color}">${esc(r.num??i+1)}</td><td class="n">${img(team)}${esc(name)}</td>${cols.map((c,j)=>`<td class="${esPuntos(c)?"pts":""}">${esc(valorColumna(c,r,j))}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
+function tablaSimple(titulo,headers,rows,clase=""){return `${titulo?`<h2>${esc(titulo)}</h2>`:""}<div class="scroll"><table class="${clase}"><thead><tr>${headers.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((v,i)=>`<td class="${i===0?"n":""}">${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+function ordenarTitulos(rows){return [...rows].sort((a,b)=>Number.parseInt(b.anio)-Number.parseInt(a.anio)||rows.indexOf(b)-rows.indexOf(a))}
+function contar(rows){const m=new Map();for(const r of rows)m.set(r.equipo,(m.get(r.equipo)||0)+1);return m}
+function ranking(m){return [...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"es"))}
+const enlaces=(url,n)=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`:"";
+function vistaHistoria(){const rows=historial?.ligas?.[liga];if(!rows)return '<p class="aviso">Historial todavía no incorporado para este torneo. No se muestran rankings incompletos como definitivos.</p>';const pro=rows.filter(r=>r.era==="profesional"),am=rows.filter(r=>r.era==="amateur");const f=historial.fuentes;return `<p class="nota">Actualizado al ${esc(historial.actualizado)} · ${liga==="hc"?enlaces(f.primera,"Fuente: AFA"):enlaces(f.nacional,"Fuente histórica")+" · "+enlaces(f.nacionalActual,"Actualización")}</p><div class="hist-layout"><div>${tablaSimple("Campeones anteriores",["Año","Edición","Campeón"],ordenarTitulos(rows).map(r=>[r.anio,r.edicion,r.equipo]),"historial")}</div><div class="hist-lado">${tablaSimple("Palmarés profesional",["Equipo","Total de ligas"],ranking(contar(pro)),"ranking")}<h2>Palmarés amateur</h2>${am.length?tablaSimple("",["Equipo","Total de ligas"],ranking(contar(am)),"ranking"):'<p class="nota">Sin era amateur en esta competición.</p>'}</div></div>${liga==="hc"?`<p class="nota">${historial.notas.slice(0,2).map(esc).join(" ")}</p>`:'<p class="nota">Desde 1986/87. No se cuentan ascensos sin campeonato.</p>'}`}
+function vistaCopas(){if(!PAISES.Argentina.split(",").some(x=>x.split(":")[1]===liga))return '<p class="aviso">El archivo de copas nacionales corresponde a la Primera División argentina. Para otras ligas todavía no se incorporó un historial de copas.</p>';if(!historial)return '<p class="nota">No se pudo cargar el archivo histórico.</p>';const rows=historial.copas.filter(r=>r.era==="profesional"),ultimas=new Map();for(const r of ordenarTitulos(rows))if(!ultimas.has(r.edicion))ultimas.set(r.edicion,r);return `<p class="nota">Última edición con campeón registrado de cada copa profesional. ${enlaces(historial.fuentes.primera,"Fuente: AFA")}. La edición puede diferir del año de disputa.</p><div class="hist-layout"><div><h2>Últimas ediciones</h2><div class="copas-grid">${[...ultimas.values()].sort((a,b)=>a.edicion.localeCompare(b.edicion,"es")).map(r=>`<article class="copa"><h3>${esc(r.edicion)}</h3><small>Edición ${esc(r.anio)}</small><strong>${esc(r.equipo)}</strong></article>`).join("")}</div></div><div class="hist-lado">${tablaSimple("Palmarés de copas nacionales",["Equipo","Copas Nacionales"],ranking(contar(rows)),"ranking")}</div></div>`}
+function vistaTitulos(){if(!PAISES.Argentina.split(",").some(x=>x.split(":")[1]===liga))return '<p class="aviso">El palmarés general cargado corresponde a clubes argentinos de Primera División. No se suman títulos de divisiones inferiores.</p>';if(!historial)return '<p class="nota">No se pudo cargar el archivo histórico.</p>';const l=contar(historial.ligas.hc.filter(r=>r.era==="profesional")),c=contar(historial.copas.filter(r=>r.era==="profesional")),i=historial.internacionales;const m=new Map([...new Set([...l.keys(),...c.keys(),...Object.keys(i)])].map(e=>[e,(l.get(e)||0)+(c.get(e)||0)+(i[e]||0)]));return `<p class="nota">Ligas de Primera + copas nacionales + títulos internacionales oficiales (CONMEBOL/FIFA y AFA-AUF profesionales). No incluye títulos amateur ni de ascenso. Corte: ${esc(historial.actualizado)}.</p>${tablaSimple("Palmarés general",["Equipo","Títulos Totales"],ranking(m),"ranking")}<details><summary>Ver desglose y fuentes</summary>${tablaSimple("",["Equipo","Ligas","Copas","Internacionales"],ranking(m).map(([e])=>[e,l.get(e)||0,c.get(e)||0,i[e]||0]))}<p class="nota">${enlaces(historial.fuentes.primera,"AFA")} · ${enlaces(historial.fuentes.internacionales,"CONMEBOL/FIFA (registro periodístico)")} · ${enlaces(historial.fuentes.rioplatenses,"Copas rioplatenses")}</p></details>`}
+const VISTAS={estadisticas:"Estadísticas",historia:"Historia",copas:"Copas nacionales",titulos:"Títulos totales"};
+function contenedorLiga(nombre,contenido){$("#detalle").innerHTML=`<h2>${esc(nombre)}</h2><div class="liga-layout"><nav class="liga-menu" aria-label="Secciones del torneo">${Object.entries(VISTAS).map(([k,n])=>`<button data-v="${k}" aria-pressed="${vista===k}">${esc(n)}</button>`).join("")}</nav><section class="liga-panel">${contenido}</section></div>`;document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{vista=b.dataset.v;location.hash=liga+(vista==="estadisticas"?"":"/"+vista)})}
+function nombreLiga(id){return Object.values(PAISES).flatMap(s=>s.split(",")).map(x=>x.split(":")).find(x=>x[1]===id)?.[0]||"Torneo"}
+function datos2026Verificados(d){const gs=(d?.tables_groups||[]).flatMap(g=>(g.tables||[]).map(t=>({...t,titulo:g.name+" "+t.name})));const anual=gs.find(g=>/anual/i.test(g.titulo));if(!anual)return false;const r=anual.table?.rows?.[0],v=r?.values?.find?.(v=>normal(v.key)==="points");return /boca/i.test(r?.entity?.object?.name||"")&&Number(valorCelda(v))===63&&anual.table.rows.length===30}
+function temporadaLiga(d){const s=[d?.league?.season?.name,d?.league?.season,d?.season?.name,d?.season,d?.league?.name,...(d?.tables_groups||[]).map(g=>g.name)].filter(x=>typeof x==="string"||typeof x==="number").join(" ");const y=[...s.matchAll(/\b20\d{2}\b/g)].map(x=>Number(x[0]));return y.length?Math.max(...y):null}
+function respaldoPrimera(){if(!respaldo)return "";return `<p class="aviso">Clausura 2026 · posiciones de respaldo (cierre de temporada). La fuente en vivo no pudo ser validada para esta edición. ${enlaces(respaldo.fuentes.zonas,"Zonas")} · ${enlaces(respaldo.fuentes.anual,"Anual")}.</p>${Object.entries(respaldo.tablas).map(([n,r])=>tablaSimple(n,["#","Equipo","Pts","PJ","PG","PE","PP","GF","GC","DG"],r,"ranking")).join("")}`}
+function respaldoStats(){return respaldo?`<p class="nota">Rankings de cierre del Clausura, incluidos playoffs, según PromediosInfo. Se muestran diez filas aun si hay empate; las asistencias pueden variar según el proveedor. ${enlaces(respaldo.fuentes.estadisticas,"Fuente")} · ${enlaces(respaldo.fuentes.goleadores,"Goleadores (TyC Sports)")}</p><div class="stats-grid">${Object.entries(respaldo.estadisticas).map(([n,r])=>`<div>${tablaSimple(n,["Jugador","Equipo",n==="Goleadores"?"Goles":"Asist."],r.slice(0,10))}</div>`).join("")}</div>`:""}
 const RONDAS=[/64/,/32/,/16|dieciseis/i,/octavos|8vos/i,/cuartos|4tos/i,/semi/i,/tercer|3er|3[º°]/i,/\bfinal\b/i];
 const ronda=n=>/fecha/i.test(n)?-1:RONDAS.findIndex(r=>r.test(n));
 function llaves(games){
@@ -78,14 +101,11 @@ function llaves(games){
     if(g.status?.enum!==3)c.fin=false;else if(g.winner>0)c.pasa=g.teams[g.winner-1]?.id}
   return Object.values(m).map(c=>{const [a,b]=c.t,d=(c.goles[a.id]||0)-(c.goles[b.id]||0);c.ganador=c.fin?(d>0?a:d<0?b:c.t.find(t=>t.id===c.pasa)):null;return c});
 }
-let cache={}, fecha=null;
-async function verLiga(){
-  const id=liga;
-  try{const r=await fetch(`liga/${id}.json?${Date.now()}`);if(!r.ok)throw 0;cache=await r.json()}catch{$("#detalle").innerHTML="<p>Todavía no hay datos de este torneo.</p>";return}
-  if(id!==liga)return;
-  try{armarLiga(cache)}
-  catch(e){console.error(e);$("#detalle").innerHTML=`<p>Error al mostrar el torneo: ${esc(e.message)}</p>`}
-}
+let cache=null, fecha=null, solicitud=0, cacheLiga="";
+async function cargarArchivo(url){try{const r=await fetch(url,{cache:"no-cache"});return r.ok?await r.json():null}catch{return null}}
+const archivos=Promise.all([cargarArchivo("datos/historial.json"),cargarArchivo("datos/primera-2026.json")]).then(([h,r])=>{historial=h;respaldo=r});
+async function verLiga(){const id=liga,n=++solicitud;await archivos;if(id!==liga||n!==solicitud)return;if(vista!=="estadisticas"){renderLiga();return}const d=await cargarArchivo(`liga/${encodeURIComponent(id)}.json`);if(id!==liga||n!==solicitud)return;if(d){cache=d;cacheLiga=id}renderLiga()}
+function renderLiga(){const d=cacheLiga===liga?cache:null,nombre=nombreLiga(liga);try{if(vista==="historia")contenedorLiga(nombre,vistaHistoria());else if(vista==="copas")contenedorLiga(nombre,vistaCopas());else if(vista==="titulos")contenedorLiga(nombre,vistaTitulos());else armarLiga(d||{})}catch(e){console.error(e);contenedorLiga(nombre,`<p class="aviso">Error al mostrar el torneo: ${esc(e.message)}</p>`)}}
 function seguro(nombre,armar){
   try{return armar()}
   catch(e){console.error(nombre,e);return `<p>No se pudo mostrar ${nombre}: ${esc(e.message)}</p>`}
@@ -97,12 +117,17 @@ function armarLiga(d){
   if(!etapas.some(f=>f.key===fecha))fecha=(etapas.find(f=>f.selected)||etapas.at(-1))?.key;
 
   const resumen=()=>{
-    const final=cuadro.find(f=>ronda(f.name)===7);
+    const finales=cuadro.filter(f=>ronda(f.name)===7&&!/reducido|ascenso|tercer|promoci[oó]n/i.test(f.name));
+    const final=finales.length===1?finales[0]:null;
     let campeon=final&&llaves(final.games)[0]?.ganador, rotulo="Campeón";
-    if(!final&&grupos.length===1){campeon=grupos[0].table.rows[0]?.entity?.object;if(!todos.length||todos.some(g=>g.status?.enum!==3))rotulo="Puntero"}
+    if(!final&&grupos.length===1){campeon=grupos[0].table.rows[0]?.entity?.object;rotulo="Puntero"}
     const zonas={};
     for(const {table:t} of grupos)for(const z of t.destinations||[])(zonas[z.name]??=[]).push(...t.rows.filter(r=>r.destination_color===z.color).map(r=>r.entity?.object).filter(Boolean));
-    return `<div class="tira"><div><h3>${rotulo}</h3>${campeon?img(campeon)+esc(campeon.name):"Por definirse"}</div>${Object.entries(zonas).map(([n,ts])=>`<div><h3>${esc(n)}</h3>${ts.map(img).join("")}</div>`).join("")}</div>`;
+    const year=temporadaLiga(d);const es2026=(!year||year<=2026)&&new Date().getFullYear()<=2026;
+    const buscar=n=>[...todos.flatMap(g=>g.teams),...grupos.flatMap(g=>g.table.rows.map(r=>r.entity?.object).filter(Boolean))].find(t=>normal(t.name).includes(normal(n)))||{name:n};
+    const tarjeta=(label,t)=>`<div><h3>${esc(label)}</h3><div class="campeon">${t?img(t)+esc(t.name):"Por definirse"}</div></div>`;
+    const destacados=liga==="ebj"&&es2026?tarjeta("Campeón 2026 · ascenso directo",buscar("Godoy Cruz"))+tarjeta("Ascenso por Reducido 2026",buscar("Deportivo Madryn")):liga==="hc"&&es2026?tarjeta("Clausura 2026",buscar("River Plate"))+tarjeta("Apertura 2026",buscar("Belgrano"))+tarjeta("Campeón de Liga 2026",buscar("Boca Juniors")):tarjeta(rotulo,campeon);
+    return `<div class="tira">${destacados}${Object.entries(liga==="hc"&&es2026&&!datos2026Verificados(d)?{}:zonas).map(([n,ts])=>`<div><h3>${esc(n)}</h3>${ts.map(img).join("")}</div>`).join("")}</div>`;
   };
   const llave=()=>cuadro.length?`<h2>Cuadro</h2><div class="cuadro">${cuadro.map(f=>`<div class="ronda"><h3>${esc(f.name)}</h3>${llaves(f.games).map(c=>`<div class="c">${c.t.map(t=>`<div class="${c.ganador?.id===t.id?"gana":""}"><span>${img(t)}${esc(t.short_name||t.name)}</span><span>${(c.idas[t.id]||[]).join(" ")}</span></div>`).join("")}</div>`).join("")}</div>`).join("")}</div>`:"";
   const partidos=()=>etapas.length?`<h2>Partidos</h2><select id="fecha" aria-label="Elegir fecha o ronda">${etapas.map(f=>`<option value="${esc(f.key)}" ${f.key===fecha?"selected":""}>${esc(f.name)}</option>`).join("")}</select>${etapas.find(f=>f.key===fecha).games.map(fila).join("")}`:"";
@@ -111,20 +136,21 @@ function armarLiga(d){
     return `<h2>Equipos</h2><div class="tira">${[...m.values()].map(t=>`<div>${img(t)}${esc(t.name)}</div>`).join("")}</div>`;
   };
 
-  $("#detalle").innerHTML=`<h2>${esc(d.league?.name)}</h2>`
-  +seguro("el resumen",resumen)
-  +seguro("el cuadro",llave)
-  +seguro("las posiciones",()=>grupos.map(g=>tabla(g.titulo,g.table)).join(""))
-  +seguro("los partidos",partidos)
-  +seguro("las estadísticas",()=>(d.players_statistics?.tables||[]).map(t=>tabla(t.name,t.table||t)).join(""))
-  +seguro("los equipos",equipos);
-  if($("#fecha"))$("#fecha").onchange=e=>{fecha=e.target.value;verLiga()};
+  const year=temporadaLiga(d),es2026=liga==="hc"&&(!year||year<=2026)&&new Date().getFullYear()<=2026,validado=es2026&&datos2026Verificados(d),usarRespaldo=es2026&&!validado;
+  const stats=(d.players_statistics?.tables||[]).map(t=>`<div>${tabla(t.name,t.table||t,{limite:10})}</div>`).join("");
+  const contenido=seguro("el resumen",resumen)+(liga==="ebj"&&(!year||year<=2026)&&new Date().getFullYear()<=2026&&historial?`<p class="nota">${enlaces(historial.fuentes.godoy,"Campeonato y ascenso (AFA)")} · ${enlaces(historial.fuentes.madryn,"Ascenso por Reducido (AFA)")}</p>`:"")
+  +(usarRespaldo?respaldoPrimera():seguro("las posiciones",()=>grupos.map(g=>tabla(g.titulo,g.table,{posiciones:true})).join("")))
+  +(usarRespaldo?`<h2>Estadísticas · Clausura 2026</h2>${respaldoStats()}`:`<h2>Estadísticas · Top 10</h2>${stats?`<div class="stats-grid">${stats}</div>`:'<p class="nota">No hay estadísticas disponibles para este torneo.</p>'}`)
+  +(usarRespaldo?`<h2>Fase final · Clausura 2026</h2>${Object.entries(respaldo?.cuadro||{}).map(([n,r])=>tablaSimple(n,["Equipo","Resultado","Equipo"],r)).join("")}<p class="nota">Fixture completo de Promiedos no validado para esta edición. Se muestran los resultados de la fase final verificados.</p>`:seguro("el cuadro",llave)+seguro("los partidos",partidos)+seguro("los equipos",equipos))
+  +(!d.league&&!usarRespaldo?'<p class="aviso">Todavía no hay datos en vivo de este torneo.</p>':"")+(d._zafut?.cacheado?'<p class="nota">Datos en caché: la actualización de la fuente no estuvo disponible.</p>':"");
+  contenedorLiga(d.league?.name||nombreLiga(liga),contenido);
+  if($("#fecha"))$("#fecha").onchange=e=>{fecha=e.target.value;renderLiga()};
 }
 function pintar(){
   document.querySelectorAll("[data-d]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===dia));
   $("#vivo").setAttribute("aria-pressed",soloVivo);
   document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===liga));
-  document.querySelector("nav").hidden=!!liga;$("#estado").hidden=$("#lista").hidden=!!liga;$("#detalle").hidden=!liga;
+  document.querySelector("header nav").hidden=!!liga;$("#estado").hidden=$("#lista").hidden=!!liga;$("#detalle").hidden=!liga;
   if(liga)return;
   if(!datos)return;
   const q=$("#q").value.toLowerCase();
@@ -135,7 +161,7 @@ function pintar(){
       const det=e===2?g.game_time_to_display||"En vivo":e===3?"Final":g.status?.name||"";
       return `<div class="p ${e===2?"vivo":""}">${equipo(g.teams[0],true)}<div class="m">${marca}<small>${esc(det)}</small></div>${equipo(g.teams[1])}</div>`}).join(""):"";
   }).join("")||"<p>No hay partidos con ese filtro. Probá otro día, elegí Todas o borrá la búsqueda.</p>";
-  $("#estado").textContent="Actualizado "+new Date(datos.actualizado).toLocaleString("es-AR");
+  const estado=datos.estados?.[dia];$("#estado").textContent=estado==="sin_datos"?"La fuente no respondió para este día.":(estado==="respaldo"?"Datos en caché · ":"Actualizado ")+(datos.actualizado?new Date(datos.actualizado).toLocaleString("es-AR"):"sin fecha");
 }
 async function cargar(){
   try{const r=await fetch("data.json?"+Date.now());if(!r.ok)throw 0;datos=await r.json();pintar()}
@@ -145,6 +171,6 @@ document.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{dia=b.dataset.d;
 $("#vivo").onclick=()=>{soloVivo=!soloVivo;pintar()};
 $("#q").oninput=pintar;
 document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{location.hash=b.dataset.l;if(!matchMedia("(min-width:801px)").matches)$("#menu").open=false;pintar()});
-function ir(){liga=location.hash.slice(1);fecha=null;$("#detalle").innerHTML="<p>Cargando…</p>";pintar();if(liga)verLiga();scrollTo(0,0)}
-onhashchange=ir;ir();cargar();setInterval(()=>{cargar();if(liga)verLiga()},60000);
+function ir(){const [id,v]=location.hash.slice(1).split("/");const nueva=id&&Object.values(PAISES).some(s=>s.split(",").some(x=>x.split(":")[1]===id))?id:"";if(nueva!==liga){fecha=null;cache=null;cacheLiga=""}liga=nueva;vista=Object.hasOwn(VISTAS,v)?v:"estadisticas";solicitud++;pintar();if(liga){contenedorLiga(nombreLiga(liga),"<p>Cargando…</p>");verLiga()}scrollTo(0,0)}
+onhashchange=ir;ir();cargar();setInterval(()=>{cargar();if(liga&&vista==="estadisticas")verLiga()},60000);
 </script></body></html>

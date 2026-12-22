@@ -1,0 +1,931 @@
+{
+  "temporada": 2026,
+  "edicion": "Clausura",
+  "actualizado": "2026-12-22",
+  "tablas": {
+    "Clausura – Zona A": [
+      [
+        1,
+        "Instituto",
+        34,
+        16,
+        10,
+        4,
+        2,
+        26,
+        15,
+        11
+      ],
+      [
+        2,
+        "Boca Juniors",
+        33,
+        16,
+        9,
+        6,
+        1,
+        24,
+        14,
+        10
+      ],
+      [
+        3,
+        "Vélez Sarsfield",
+        28,
+        16,
+        7,
+        7,
+        2,
+        25,
+        17,
+        8
+      ],
+      [
+        4,
+        "Defensa y Justicia",
+        28,
+        16,
+        8,
+        4,
+        4,
+        21,
+        15,
+        6
+      ],
+      [
+        5,
+        "Lanús",
+        26,
+        16,
+        7,
+        5,
+        4,
+        19,
+        12,
+        7
+      ],
+      [
+        6,
+        "Newell's Old Boys",
+        23,
+        16,
+        5,
+        8,
+        3,
+        16,
+        13,
+        3
+      ],
+      [
+        7,
+        "Independiente",
+        23,
+        16,
+        6,
+        5,
+        5,
+        15,
+        16,
+        -1
+      ],
+      [
+        8,
+        "Gimnasia de Mendoza",
+        22,
+        16,
+        6,
+        4,
+        6,
+        18,
+        17,
+        1
+      ],
+      [
+        9,
+        "Unión",
+        21,
+        16,
+        6,
+        3,
+        7,
+        24,
+        24,
+        0
+      ],
+      [
+        10,
+        "Platense",
+        20,
+        16,
+        5,
+        5,
+        6,
+        18,
+        20,
+        -2
+      ],
+      [
+        11,
+        "San Lorenzo",
+        19,
+        16,
+        5,
+        4,
+        7,
+        9,
+        16,
+        -7
+      ],
+      [
+        12,
+        "Estudiantes de La Plata",
+        16,
+        16,
+        4,
+        4,
+        8,
+        21,
+        22,
+        -1
+      ],
+      [
+        13,
+        "Talleres de Córdoba",
+        13,
+        16,
+        3,
+        4,
+        9,
+        17,
+        23,
+        -6
+      ],
+      [
+        14,
+        "Deportivo Riestra",
+        12,
+        16,
+        2,
+        6,
+        8,
+        11,
+        19,
+        -8
+      ],
+      [
+        15,
+        "Central Córdoba (Santiago del Estero)",
+        11,
+        16,
+        2,
+        5,
+        9,
+        12,
+        26,
+        -14
+      ]
+    ],
+    "Clausura – Zona B": [
+      [
+        1,
+        "Rosario Central",
+        34,
+        16,
+        10,
+        4,
+        2,
+        26,
+        12,
+        14
+      ],
+      [
+        2,
+        "Argentinos Juniors",
+        31,
+        16,
+        9,
+        4,
+        3,
+        20,
+        14,
+        6
+      ],
+      [
+        3,
+        "Gimnasia y Esgrima La Plata",
+        31,
+        16,
+        9,
+        4,
+        3,
+        25,
+        20,
+        5
+      ],
+      [
+        4,
+        "River Plate",
+        26,
+        16,
+        8,
+        2,
+        6,
+        21,
+        14,
+        7
+      ],
+      [
+        5,
+        "Barracas Central",
+        26,
+        16,
+        7,
+        5,
+        4,
+        17,
+        13,
+        4
+      ],
+      [
+        6,
+        "Belgrano",
+        23,
+        16,
+        6,
+        5,
+        5,
+        17,
+        15,
+        2
+      ],
+      [
+        7,
+        "Independiente Rivadavia",
+        23,
+        16,
+        6,
+        5,
+        5,
+        21,
+        24,
+        -3
+      ],
+      [
+        8,
+        "Huracán",
+        22,
+        16,
+        6,
+        4,
+        6,
+        14,
+        16,
+        -2
+      ],
+      [
+        9,
+        "Sarmiento de Junín",
+        21,
+        16,
+        6,
+        3,
+        7,
+        23,
+        24,
+        -1
+      ],
+      [
+        10,
+        "Tigre",
+        19,
+        16,
+        5,
+        4,
+        7,
+        16,
+        16,
+        0
+      ],
+      [
+        11,
+        "Atlético Tucumán",
+        18,
+        16,
+        4,
+        6,
+        6,
+        16,
+        17,
+        -1
+      ],
+      [
+        12,
+        "Banfield",
+        15,
+        16,
+        3,
+        6,
+        7,
+        18,
+        25,
+        -7
+      ],
+      [
+        13,
+        "Racing Club",
+        15,
+        16,
+        4,
+        3,
+        9,
+        16,
+        24,
+        -8
+      ],
+      [
+        14,
+        "Aldosivi",
+        11,
+        16,
+        3,
+        2,
+        11,
+        16,
+        26,
+        -10
+      ],
+      [
+        15,
+        "Estudiantes de Río Cuarto",
+        9,
+        16,
+        2,
+        3,
+        11,
+        10,
+        23,
+        -13
+      ]
+    ],
+    "Tabla anual 2026": [
+      [
+        1,
+        "Boca Juniors",
+        63,
+        32,
+        17,
+        12,
+        3,
+        46,
+        23,
+        23
+      ],
+      [
+        2,
+        "Rosario Central",
+        62,
+        32,
+        18,
+        8,
+        6,
+        46,
+        28,
+        18
+      ],
+      [
+        3,
+        "Argentinos Juniors",
+        60,
+        32,
+        17,
+        9,
+        6,
+        37,
+        27,
+        10
+      ],
+      [
+        4,
+        "Independiente Rivadavia",
+        57,
+        32,
+        16,
+        9,
+        7,
+        50,
+        39,
+        11
+      ],
+      [
+        5,
+        "Gimnasia y Esgrima La Plata",
+        57,
+        32,
+        17,
+        6,
+        9,
+        44,
+        39,
+        5
+      ],
+      [
+        6,
+        "Vélez Sarsfield",
+        56,
+        32,
+        14,
+        14,
+        4,
+        43,
+        29,
+        14
+      ],
+      [
+        7,
+        "River Plate",
+        55,
+        32,
+        17,
+        4,
+        11,
+        43,
+        26,
+        17
+      ],
+      [
+        8,
+        "Instituto",
+        55,
+        32,
+        16,
+        7,
+        9,
+        43,
+        32,
+        11
+      ],
+      [
+        9,
+        "Lanús",
+        50,
+        32,
+        13,
+        11,
+        8,
+        37,
+        27,
+        10
+      ],
+      [
+        10,
+        "Belgrano",
+        49,
+        32,
+        13,
+        10,
+        9,
+        34,
+        28,
+        6
+      ],
+      [
+        11,
+        "Estudiantes de La Plata",
+        47,
+        32,
+        13,
+        8,
+        11,
+        40,
+        29,
+        11
+      ],
+      [
+        12,
+        "Barracas Central",
+        47,
+        32,
+        12,
+        11,
+        9,
+        32,
+        28,
+        4
+      ],
+      [
+        13,
+        "Defensa y Justicia",
+        47,
+        32,
+        12,
+        11,
+        9,
+        39,
+        36,
+        3
+      ],
+      [
+        14,
+        "Independiente",
+        47,
+        32,
+        12,
+        11,
+        9,
+        39,
+        36,
+        3
+      ],
+      [
+        15,
+        "Huracán",
+        44,
+        32,
+        11,
+        11,
+        10,
+        31,
+        29,
+        2
+      ],
+      [
+        16,
+        "Unión",
+        42,
+        32,
+        11,
+        9,
+        12,
+        48,
+        44,
+        4
+      ],
+      [
+        17,
+        "Gimnasia de Mendoza",
+        41,
+        32,
+        11,
+        8,
+        13,
+        32,
+        39,
+        -7
+      ],
+      [
+        18,
+        "San Lorenzo",
+        41,
+        32,
+        10,
+        11,
+        11,
+        23,
+        30,
+        -7
+      ],
+      [
+        19,
+        "Sarmiento de Junín",
+        40,
+        32,
+        12,
+        4,
+        16,
+        36,
+        44,
+        -8
+      ],
+      [
+        20,
+        "Tigre",
+        39,
+        32,
+        9,
+        12,
+        11,
+        34,
+        31,
+        3
+      ],
+      [
+        21,
+        "Talleres de Córdoba",
+        39,
+        32,
+        10,
+        9,
+        13,
+        34,
+        36,
+        -2
+      ],
+      [
+        22,
+        "Newell's Old Boys",
+        38,
+        32,
+        8,
+        14,
+        10,
+        31,
+        40,
+        -9
+      ],
+      [
+        23,
+        "Racing Club",
+        36,
+        32,
+        9,
+        9,
+        14,
+        33,
+        39,
+        -6
+      ],
+      [
+        24,
+        "Platense",
+        36,
+        32,
+        8,
+        12,
+        12,
+        28,
+        35,
+        -7
+      ],
+      [
+        25,
+        "Banfield",
+        33,
+        32,
+        8,
+        9,
+        15,
+        35,
+        44,
+        -9
+      ],
+      [
+        26,
+        "Atlético Tucumán",
+        32,
+        32,
+        7,
+        11,
+        14,
+        31,
+        37,
+        -6
+      ],
+      [
+        27,
+        "Central Córdoba (Santiago del Estero)",
+        27,
+        32,
+        6,
+        9,
+        17,
+        23,
+        47,
+        -24
+      ],
+      [
+        28,
+        "Deportivo Riestra",
+        23,
+        32,
+        3,
+        14,
+        15,
+        16,
+        31,
+        -15
+      ],
+      [
+        29,
+        "Aldosivi",
+        19,
+        32,
+        3,
+        10,
+        19,
+        22,
+        45,
+        -23
+      ],
+      [
+        30,
+        "Estudiantes de Río Cuarto",
+        14,
+        32,
+        3,
+        5,
+        24,
+        15,
+        47,
+        -32
+      ]
+    ]
+  },
+  "estadisticas": {
+    "Goleadores": [
+      [
+        "Ronaldo Martínez",
+        "Talleres / Vélez",
+        12
+      ],
+      [
+        "Agustín Módica",
+        "Gimnasia de Mendoza",
+        10
+      ],
+      [
+        "Ángel Correa",
+        "River Plate",
+        9
+      ],
+      [
+        "Cristian Tarragona",
+        "Unión",
+        9
+      ],
+      [
+        "Junior Marabel",
+        "Sarmiento de Junín",
+        8
+      ],
+      [
+        "Andrés Vombergar",
+        "Aldosivi",
+        7
+      ],
+      [
+        "Jordy Caicedo",
+        "Huracán",
+        7
+      ],
+      [
+        "Alex Arce",
+        "Independiente Rivadavia",
+        7
+      ],
+      [
+        "Ángel Di María",
+        "Rosario Central",
+        7
+      ],
+      [
+        "Gastón Ávila",
+        "Rosario Central",
+        6
+      ]
+    ],
+    "Asistencias": [
+      [
+        "Alex Luna",
+        "Instituto",
+        6
+      ],
+      [
+        "David Barbona",
+        "Defensa y Justicia",
+        6
+      ],
+      [
+        "Jabes Saralegui",
+        "Tigre",
+        5
+      ],
+      [
+        "Juan Manuel Gutiérrez",
+        "Defensa y Justicia",
+        5
+      ],
+      [
+        "Matías Fernández",
+        "Independiente Rivadavia",
+        5
+      ],
+      [
+        "Elías Gómez",
+        "Vélez Sarsfield",
+        4
+      ],
+      [
+        "Facundo Lencioni",
+        "Gimnasia de Mendoza",
+        4
+      ],
+      [
+        "Ignacio Fernández",
+        "Gimnasia y Esgrima La Plata",
+        4
+      ],
+      [
+        "Lautaro Blanco",
+        "Boca Juniors",
+        4
+      ],
+      [
+        "Lautaro Godoy",
+        "Atlético Tucumán",
+        4
+      ]
+    ]
+  },
+  "fuentes": {
+    "zonas": "https://351deportes.com.ar/posiciones",
+    "anual": "https://351deportes.com.ar/posiciones?ver=anual",
+    "estadisticas": "https://promediosinfo.com/liga/argentina.html",
+    "balance": "https://www.elgrafico.com.ar/articulo/primera-division/104501/los-50-datos-que-dejo-el-clausura-2026-de-la-estrella-38-de-river-a-los-numeros-definitivos-del-anio",
+    "goleadores": "https://www.tycsports.com/estadisticas/liga-profesional-de-futbol/tabla-de-goleadores.html"
+  },
+  "cuadro": {
+    "Octavos de final": [
+      [
+        "Instituto",
+        "2 - 1",
+        "Huracán"
+      ],
+      [
+        "River Plate",
+        "3 - 1",
+        "Lanús"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 2",
+        "Independiente"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 2 (3 - 1 pen.)",
+        "Belgrano"
+      ],
+      [
+        "Rosario Central",
+        "3 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Defensa y Justicia",
+        "0 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Boca Juniors",
+        "2 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "4 - 2",
+        "Newell's Old Boys"
+      ]
+    ],
+    "Cuartos de final": [
+      [
+        "Instituto",
+        "0 - 1",
+        "River Plate"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 1 (1 - 3 pen.)",
+        "Independiente"
+      ],
+      [
+        "Rosario Central",
+        "2 - 2 (3 - 2 pen.)",
+        "Barracas Central"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "Gimnasia y Esgrima La Plata"
+      ]
+    ],
+    "Semifinales": [
+      [
+        "River Plate",
+        "6 - 1",
+        "Independiente"
+      ],
+      [
+        "Rosario Central",
+        "2 - 0",
+        "Boca Juniors"
+      ]
+    ],
+    "Final": [
+      [
+        "Rosario Central",
+        "0 - 0 (2 - 4 pen.)",
+        "River Plate"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1920 @@
+{
+  "actualizado": "2026-12-22",
+  "ligas": {
+    "hc": [
+      {
+        "anio": "1891",
+        "edicion": "Campeonato",
+        "equipo": "Saint Andrew's",
+        "era": "amateur"
+      },
+      {
+        "anio": "1893",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1894",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1895",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1896",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Academy",
+        "era": "amateur"
+      },
+      {
+        "anio": "1897",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1898",
+        "edicion": "Campeonato",
+        "equipo": "Lomas Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1899",
+        "edicion": "Campeonato",
+        "equipo": "Belgrano Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1900",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1901",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1902",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1903",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1904",
+        "edicion": "Campeonato",
+        "equipo": "Belgrano Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1905",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1906",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1907",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1908",
+        "edicion": "Campeonato",
+        "equipo": "Belgrano Athletic",
+        "era": "amateur"
+      },
+      {
+        "anio": "1909",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1910",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1911",
+        "edicion": "Campeonato",
+        "equipo": "Alumni",
+        "era": "amateur"
+      },
+      {
+        "anio": "1912",
+        "edicion": "AAF",
+        "equipo": "Quilmes",
+        "era": "amateur"
+      },
+      {
+        "anio": "1912",
+        "edicion": "FAF",
+        "equipo": "Porteño",
+        "era": "amateur"
+      },
+      {
+        "anio": "1913",
+        "edicion": "AAF",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1913",
+        "edicion": "FAF",
+        "equipo": "Estudiantes de La Plata",
+        "era": "amateur"
+      },
+      {
+        "anio": "1914",
+        "edicion": "AAF",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1914",
+        "edicion": "FAF",
+        "equipo": "Porteño",
+        "era": "amateur"
+      },
+      {
+        "anio": "1915",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1916",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1917",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1918",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1919",
+        "edicion": "AAF",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1919",
+        "edicion": "AAmF",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1920",
+        "edicion": "AAF",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1920",
+        "edicion": "AAmF",
+        "equipo": "River Plate",
+        "era": "amateur"
+      },
+      {
+        "anio": "1921",
+        "edicion": "AAF",
+        "equipo": "Huracán",
+        "era": "amateur"
+      },
+      {
+        "anio": "1921",
+        "edicion": "AAmF",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1922",
+        "edicion": "AAF",
+        "equipo": "Huracán",
+        "era": "amateur"
+      },
+      {
+        "anio": "1922",
+        "edicion": "AAmF",
+        "equipo": "Independiente",
+        "era": "amateur"
+      },
+      {
+        "anio": "1923",
+        "edicion": "AAF",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1923",
+        "edicion": "AAmF",
+        "equipo": "San Lorenzo",
+        "era": "amateur"
+      },
+      {
+        "anio": "1924",
+        "edicion": "AAF",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1924",
+        "edicion": "AAmF",
+        "equipo": "San Lorenzo",
+        "era": "amateur"
+      },
+      {
+        "anio": "1925",
+        "edicion": "AAF",
+        "equipo": "Huracán",
+        "era": "amateur"
+      },
+      {
+        "anio": "1925",
+        "edicion": "AAmF",
+        "equipo": "Racing Club",
+        "era": "amateur"
+      },
+      {
+        "anio": "1926",
+        "edicion": "AAF",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1926",
+        "edicion": "AAmF",
+        "equipo": "Independiente",
+        "era": "amateur"
+      },
+      {
+        "anio": "1927",
+        "edicion": "Campeonato",
+        "equipo": "San Lorenzo",
+        "era": "amateur"
+      },
+      {
+        "anio": "1928",
+        "edicion": "Campeonato",
+        "equipo": "Huracán",
+        "era": "amateur"
+      },
+      {
+        "anio": "1929",
+        "edicion": "Campeonato",
+        "equipo": "Gimnasia y Esgrima La Plata",
+        "era": "amateur"
+      },
+      {
+        "anio": "1930",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "amateur"
+      },
+      {
+        "anio": "1931",
+        "edicion": "AAF",
+        "equipo": "Estudiantil Porteño",
+        "era": "amateur"
+      },
+      {
+        "anio": "1932",
+        "edicion": "AAF",
+        "equipo": "Sportivo Barracas",
+        "era": "amateur"
+      },
+      {
+        "anio": "1933",
+        "edicion": "AAF",
+        "equipo": "Dock Sud",
+        "era": "amateur"
+      },
+      {
+        "anio": "1934",
+        "edicion": "AAF",
+        "equipo": "Estudiantil Porteño",
+        "era": "amateur"
+      },
+      {
+        "anio": "1931",
+        "edicion": "LAF",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1932",
+        "edicion": "LAF",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1933",
+        "edicion": "LAF",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1934",
+        "edicion": "LAF",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1935",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1936",
+        "edicion": "Copa de Honor",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1936",
+        "edicion": "Copa Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1936",
+        "edicion": "Copa de Oro",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1937",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1938",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1939",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1940",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1941",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1942",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1943",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1944",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1945",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1946",
+        "edicion": "Campeonato",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1947",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1948",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1949",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1950",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1951",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1952",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1953",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1954",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1955",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1956",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1957",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1958",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1959",
+        "edicion": "Campeonato",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1960",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1961",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1962",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1963",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1964",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1965",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1966",
+        "edicion": "Campeonato",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "1967",
+        "edicion": "Metropolitano",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "1967",
+        "edicion": "Nacional",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1968",
+        "edicion": "Metropolitano",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1968",
+        "edicion": "Nacional",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1969",
+        "edicion": "Metropolitano",
+        "equipo": "Chacarita Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1969",
+        "edicion": "Nacional",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1970",
+        "edicion": "Metropolitano",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1970",
+        "edicion": "Nacional",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1971",
+        "edicion": "Metropolitano",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1971",
+        "edicion": "Nacional",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "1972",
+        "edicion": "Metropolitano",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1972",
+        "edicion": "Nacional",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1973",
+        "edicion": "Metropolitano",
+        "equipo": "Huracán",
+        "era": "profesional"
+      },
+      {
+        "anio": "1973",
+        "edicion": "Nacional",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "1974",
+        "edicion": "Metropolitano",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "1974",
+        "edicion": "Nacional",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1975",
+        "edicion": "Metropolitano",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1975",
+        "edicion": "Nacional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1976",
+        "edicion": "Metropolitano",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1976",
+        "edicion": "Nacional",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1977",
+        "edicion": "Metropolitano",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1977",
+        "edicion": "Nacional",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1978",
+        "edicion": "Metropolitano",
+        "equipo": "Quilmes",
+        "era": "profesional"
+      },
+      {
+        "anio": "1978",
+        "edicion": "Nacional",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1979",
+        "edicion": "Metropolitano",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1979",
+        "edicion": "Nacional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1980",
+        "edicion": "Metropolitano",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1980",
+        "edicion": "Nacional",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "1981",
+        "edicion": "Metropolitano",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1981",
+        "edicion": "Nacional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1982",
+        "edicion": "Metropolitano",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "1982",
+        "edicion": "Nacional",
+        "equipo": "Ferro Carril Oeste",
+        "era": "profesional"
+      },
+      {
+        "anio": "1983",
+        "edicion": "Metropolitano",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1983",
+        "edicion": "Nacional",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "1984",
+        "edicion": "Metropolitano",
+        "equipo": "Argentinos Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1984",
+        "edicion": "Nacional",
+        "equipo": "Ferro Carril Oeste",
+        "era": "profesional"
+      },
+      {
+        "anio": "1985",
+        "edicion": "Nacional",
+        "equipo": "Argentinos Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1985/86",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1986/87",
+        "edicion": "Campeonato",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "1987/88",
+        "edicion": "Campeonato",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "1988/89",
+        "edicion": "Campeonato",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1989/90",
+        "edicion": "Campeonato",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1990/91",
+        "edicion": "Campeonato",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "1991",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1992",
+        "edicion": "Clausura",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "1992",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1993",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1993",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1994",
+        "edicion": "Clausura",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "1994",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1995",
+        "edicion": "Clausura",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "1995",
+        "edicion": "Apertura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1996",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1996",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1997",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1997",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "1998",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1998",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1999",
+        "edicion": "Clausura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1999",
+        "edicion": "Apertura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2000",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2000",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2001",
+        "edicion": "Clausura",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2001",
+        "edicion": "Apertura",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "2002",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2002",
+        "edicion": "Apertura",
+        "equipo": "Independiente",
+        "era": "profesional"
+      },
+      {
+        "anio": "2003",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2003",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2004",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2004",
+        "edicion": "Apertura",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "2005",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2005",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2006",
+        "edicion": "Clausura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2006",
+        "edicion": "Apertura",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "2007",
+        "edicion": "Clausura",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2007",
+        "edicion": "Apertura",
+        "equipo": "Lanús",
+        "era": "profesional"
+      },
+      {
+        "anio": "2008",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2008",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2009",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2009",
+        "edicion": "Apertura",
+        "equipo": "Banfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2010",
+        "edicion": "Clausura",
+        "equipo": "Argentinos Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2010",
+        "edicion": "Apertura",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "2011",
+        "edicion": "Clausura",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2011",
+        "edicion": "Apertura",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2012",
+        "edicion": "Clausura",
+        "equipo": "Arsenal",
+        "era": "profesional"
+      },
+      {
+        "anio": "2012",
+        "edicion": "Inicial",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2013",
+        "edicion": "Final",
+        "equipo": "Newell's Old Boys",
+        "era": "profesional"
+      },
+      {
+        "anio": "2013",
+        "edicion": "Campeón 2012/13",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2013",
+        "edicion": "Inicial",
+        "equipo": "San Lorenzo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2014",
+        "edicion": "Final",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2014",
+        "edicion": "Transición",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "2015",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2016",
+        "edicion": "Transición",
+        "equipo": "Lanús",
+        "era": "profesional"
+      },
+      {
+        "anio": "2016/17",
+        "edicion": "Campeonato",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2017/18",
+        "edicion": "Superliga",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2018/19",
+        "edicion": "Superliga",
+        "equipo": "Racing Club",
+        "era": "profesional"
+      },
+      {
+        "anio": "2019/20",
+        "edicion": "Superliga",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2021",
+        "edicion": "Liga Profesional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2022",
+        "edicion": "Liga Profesional",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2023",
+        "edicion": "Liga Profesional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2024",
+        "edicion": "Liga Profesional",
+        "equipo": "Vélez Sarsfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2025",
+        "edicion": "Apertura",
+        "equipo": "Platense",
+        "era": "profesional"
+      },
+      {
+        "anio": "2025",
+        "edicion": "Tabla anual",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "2025",
+        "edicion": "Clausura",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "2026",
+        "edicion": "Apertura",
+        "equipo": "Belgrano",
+        "era": "profesional"
+      },
+      {
+        "anio": "2026",
+        "edicion": "Tabla anual",
+        "equipo": "Boca Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2026",
+        "edicion": "Clausura",
+        "equipo": "River Plate",
+        "era": "profesional"
+      }
+    ],
+    "ebj": [
+      {
+        "anio": "1986/87",
+        "edicion": "Nacional B",
+        "equipo": "Deportivo Armenio",
+        "era": "profesional"
+      },
+      {
+        "anio": "1987/88",
+        "edicion": "Nacional B",
+        "equipo": "Deportivo Mandiyú",
+        "era": "profesional"
+      },
+      {
+        "anio": "1988/89",
+        "edicion": "Nacional B",
+        "equipo": "Chaco For Ever",
+        "era": "profesional"
+      },
+      {
+        "anio": "1989/90",
+        "edicion": "Nacional B",
+        "equipo": "Huracán",
+        "era": "profesional"
+      },
+      {
+        "anio": "1990/91",
+        "edicion": "Nacional B",
+        "equipo": "Quilmes",
+        "era": "profesional"
+      },
+      {
+        "anio": "1991/92",
+        "edicion": "Nacional B",
+        "equipo": "Lanús",
+        "era": "profesional"
+      },
+      {
+        "anio": "1992/93",
+        "edicion": "Nacional B",
+        "equipo": "Banfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "1993/94",
+        "edicion": "Nacional B",
+        "equipo": "Gimnasia de Jujuy",
+        "era": "profesional"
+      },
+      {
+        "anio": "1994/95",
+        "edicion": "Nacional B",
+        "equipo": "Estudiantes de La Plata",
+        "era": "profesional"
+      },
+      {
+        "anio": "1995/96",
+        "edicion": "Primera B Nacional",
+        "equipo": "Huracán Corrientes",
+        "era": "profesional"
+      },
+      {
+        "anio": "1996/97",
+        "edicion": "Primera B Nacional",
+        "equipo": "Argentinos Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "1997/98",
+        "edicion": "Primera B Nacional",
+        "equipo": "Talleres de Córdoba",
+        "era": "profesional"
+      },
+      {
+        "anio": "1998/99",
+        "edicion": "Primera B Nacional",
+        "equipo": "Instituto",
+        "era": "profesional"
+      },
+      {
+        "anio": "1999/00",
+        "edicion": "Primera B Nacional",
+        "equipo": "Huracán",
+        "era": "profesional"
+      },
+      {
+        "anio": "2000/01",
+        "edicion": "Primera B Nacional",
+        "equipo": "Banfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2001/02",
+        "edicion": "Primera B Nacional",
+        "equipo": "Olimpo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2002/03",
+        "edicion": "Primera B Nacional",
+        "equipo": "Atlético de Rafaela",
+        "era": "profesional"
+      },
+      {
+        "anio": "2003/04",
+        "edicion": "Primera B Nacional",
+        "equipo": "Instituto",
+        "era": "profesional"
+      },
+      {
+        "anio": "2004/05",
+        "edicion": "Primera B Nacional",
+        "equipo": "Tiro Federal de Rosario",
+        "era": "profesional"
+      },
+      {
+        "anio": "2005/06",
+        "edicion": "Primera B Nacional",
+        "equipo": "Godoy Cruz",
+        "era": "profesional"
+      },
+      {
+        "anio": "2006/07",
+        "edicion": "Primera B Nacional",
+        "equipo": "Olimpo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2007/08",
+        "edicion": "Primera B Nacional",
+        "equipo": "San Martín de Tucumán",
+        "era": "profesional"
+      },
+      {
+        "anio": "2008/09",
+        "edicion": "Primera B Nacional",
+        "equipo": "Atlético Tucumán",
+        "era": "profesional"
+      },
+      {
+        "anio": "2009/10",
+        "edicion": "Primera B Nacional",
+        "equipo": "Olimpo",
+        "era": "profesional"
+      },
+      {
+        "anio": "2010/11",
+        "edicion": "Primera B Nacional",
+        "equipo": "Atlético de Rafaela",
+        "era": "profesional"
+      },
+      {
+        "anio": "2011/12",
+        "edicion": "Primera B Nacional",
+        "equipo": "River Plate",
+        "era": "profesional"
+      },
+      {
+        "anio": "2012/13",
+        "edicion": "Primera B Nacional",
+        "equipo": "Rosario Central",
+        "era": "profesional"
+      },
+      {
+        "anio": "2013/14",
+        "edicion": "Primera B Nacional",
+        "equipo": "Banfield",
+        "era": "profesional"
+      },
+      {
+        "anio": "2015",
+        "edicion": "Primera B Nacional",
+        "equipo": "Atlético Tucumán",
+        "era": "profesional"
+      },
+      {
+        "anio": "2016",
+        "edicion": "Transición",
+        "equipo": "Talleres de Córdoba",
+        "era": "profesional"
+      },
+      {
+        "anio": "2016/17",
+        "edicion": "Primera B Nacional",
+        "equipo": "Argentinos Juniors",
+        "era": "profesional"
+      },
+      {
+        "anio": "2017/18",
+        "edicion": "Primera B Nacional",
+        "equipo": "Aldosivi",
+        "era": "profesional"
+      },
+      {
+        "anio": "2018/19",
+        "edicion": "Primera B Nacional",
+        "equipo": "Arsenal",
+        "era": "profesional"
+      },
+      {
+        "anio": "2020",
+        "edicion": "Transición",
+        "equipo": "Sarmiento de Junín",
+        "era": "profesional"
+      },
+      {
+        "anio": "2021",
+        "edicion": "Primera Nacional",
+        "equipo": "Tigre",
+        "era": "profesional"
+      },
+      {
+        "anio": "2022",
+        "edicion": "Primera Nacional",
+        "equipo": "Belgrano",
+        "era": "profesional"
+      },
+      {
+        "anio": "2023",
+        "edicion": "Primera Nacional",
+        "equipo": "Independiente Rivadavia",
+        "era": "profesional"
+      },
+      {
+        "anio": "2024",
+        "edicion": "Primera Nacional",
+        "equipo": "Aldosivi",
+        "era": "profesional"
+      },
+      {
+        "anio": "2025",
+        "edicion": "Primera Nacional",
+        "equipo": "Gimnasia de Mendoza",
+        "era": "profesional"
+      },
+      {
+        "anio": "2026",
+        "edicion": "Primera Nacional",
+        "equipo": "Godoy Cruz",
+        "era": "profesional"
+      }
+    ]
+  },
+  "copas": [
+    {
+      "anio": "1932",
+      "edicion": "Copa Competencia Liga Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1932",
+      "edicion": "Copa Beccar Varela",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "1933",
+      "edicion": "Copa Competencia Liga Argentina",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "1933",
+      "edicion": "Copa Beccar Varela",
+      "equipo": "Central Córdoba (Rosario)",
+      "era": "profesional"
+    },
+    {
+      "anio": "1937",
+      "edicion": "Copa Ibarguren",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1938",
+      "edicion": "Copa Ibarguren",
+      "equipo": "Independiente",
+      "era": "profesional"
+    },
+    {
+      "anio": "1939",
+      "edicion": "Copa Ibarguren",
+      "equipo": "Independiente",
+      "era": "profesional"
+    },
+    {
+      "anio": "1939",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "Independiente",
+      "era": "profesional"
+    },
+    {
+      "anio": "1940",
+      "edicion": "Copa Ibarguren",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "1941",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1941",
+      "edicion": "Copa Ibarguren",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1942",
+      "edicion": "Copa Ibarguren",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1942",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "Huracán",
+      "era": "profesional"
+    },
+    {
+      "anio": "1943",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "Huracán",
+      "era": "profesional"
+    },
+    {
+      "anio": "1943",
+      "edicion": "Copa Pedro Pablo Ramírez",
+      "equipo": "San Lorenzo",
+      "era": "profesional"
+    },
+    {
+      "anio": "1944",
+      "edicion": "Copa Ibarguren",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "1944",
+      "edicion": "Copa Pedro Pablo Ramírez",
+      "equipo": "San Martín de Tucumán",
+      "era": "profesional"
+    },
+    {
+      "anio": "1944",
+      "edicion": "Copa Competencia Británica",
+      "equipo": "Huracán",
+      "era": "profesional"
+    },
+    {
+      "anio": "1944",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "1945",
+      "edicion": "Copa Pedro Pablo Ramírez",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "1945",
+      "edicion": "Copa Competencia Británica",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "1946",
+      "edicion": "Copa Competencia Británica",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "1949",
+      "edicion": "Copa Adrián Escobar",
+      "equipo": "Newell's Old Boys",
+      "era": "profesional"
+    },
+    {
+      "anio": "1952",
+      "edicion": "Copa Ibarguren",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "1955",
+      "edicion": "Copa Juan Domingo Perón",
+      "equipo": "Lanús",
+      "era": "profesional"
+    },
+    {
+      "anio": "1958",
+      "edicion": "Copa Suecia",
+      "equipo": "Atlanta",
+      "era": "profesional"
+    },
+    {
+      "anio": "1959/60",
+      "edicion": "Copa Campeonato de Campeones",
+      "equipo": "Atlético Tucumán",
+      "era": "profesional"
+    },
+    {
+      "anio": "1969",
+      "edicion": "Copa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "1993",
+      "edicion": "Copa Centenario de la AFA",
+      "equipo": "Gimnasia y Esgrima La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2011/12",
+      "edicion": "Copa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2012",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Arsenal",
+      "era": "profesional"
+    },
+    {
+      "anio": "2012/13",
+      "edicion": "Copa Argentina",
+      "equipo": "Arsenal",
+      "era": "profesional"
+    },
+    {
+      "anio": "2013",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Vélez Sarsfield",
+      "era": "profesional"
+    },
+    {
+      "anio": "2013/14",
+      "edicion": "Copa Campeonato",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2013/14",
+      "edicion": "Copa Argentina",
+      "equipo": "Huracán",
+      "era": "profesional"
+    },
+    {
+      "anio": "2014",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Huracán",
+      "era": "profesional"
+    },
+    {
+      "anio": "2014/15",
+      "edicion": "Copa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2015",
+      "edicion": "Supercopa Argentina",
+      "equipo": "San Lorenzo",
+      "era": "profesional"
+    },
+    {
+      "anio": "2016",
+      "edicion": "Copa Bicentenario",
+      "equipo": "Lanús",
+      "era": "profesional"
+    },
+    {
+      "anio": "2015/16",
+      "edicion": "Copa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2016",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Lanús",
+      "era": "profesional"
+    },
+    {
+      "anio": "2017",
+      "edicion": "Copa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2017",
+      "edicion": "Supercopa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2017/18",
+      "edicion": "Copa Argentina",
+      "equipo": "Rosario Central",
+      "era": "profesional"
+    },
+    {
+      "anio": "2018",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2019",
+      "edicion": "Copa de la Superliga",
+      "equipo": "Tigre",
+      "era": "profesional"
+    },
+    {
+      "anio": "2019",
+      "edicion": "Copa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2019",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "2020",
+      "edicion": "Copa de la Liga Profesional",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2019",
+      "edicion": "Supercopa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2021",
+      "edicion": "Copa de la Liga Profesional",
+      "equipo": "Colón",
+      "era": "profesional"
+    },
+    {
+      "anio": "2019/20",
+      "edicion": "Copa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2021",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2022",
+      "edicion": "Copa de la Liga Profesional",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2022",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "2022",
+      "edicion": "Copa Argentina",
+      "equipo": "Patronato",
+      "era": "profesional"
+    },
+    {
+      "anio": "2022",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2022",
+      "edicion": "Supercopa Internacional",
+      "equipo": "Racing Club",
+      "era": "profesional"
+    },
+    {
+      "anio": "2023",
+      "edicion": "Copa de la Liga Profesional",
+      "equipo": "Rosario Central",
+      "era": "profesional"
+    },
+    {
+      "anio": "2023",
+      "edicion": "Copa Argentina",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2023",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2023",
+      "edicion": "Supercopa Argentina",
+      "equipo": "River Plate",
+      "era": "profesional"
+    },
+    {
+      "anio": "2024",
+      "edicion": "Copa de la Liga Profesional",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2024",
+      "edicion": "Copa Argentina",
+      "equipo": "Central Córdoba (Santiago del Estero)",
+      "era": "profesional"
+    },
+    {
+      "anio": "2024",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2023",
+      "edicion": "Supercopa Internacional",
+      "equipo": "Talleres de Córdoba",
+      "era": "profesional"
+    },
+    {
+      "anio": "2024",
+      "edicion": "Supercopa Internacional",
+      "equipo": "Vélez Sarsfield",
+      "era": "profesional"
+    },
+    {
+      "anio": "2024",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Vélez Sarsfield",
+      "era": "profesional"
+    },
+    {
+      "anio": "2025",
+      "edicion": "Copa Argentina",
+      "equipo": "Independiente Rivadavia",
+      "era": "profesional"
+    },
+    {
+      "anio": "2025",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2025",
+      "edicion": "Supercopa Internacional",
+      "equipo": "Rosario Central",
+      "era": "profesional"
+    },
+    {
+      "anio": "2026",
+      "edicion": "Supercopa Argentina",
+      "equipo": "Estudiantes de La Plata",
+      "era": "profesional"
+    },
+    {
+      "anio": "2026",
+      "edicion": "Copa Argentina",
+      "equipo": "Boca Juniors",
+      "era": "profesional"
+    },
+    {
+      "anio": "2026",
+      "edicion": "Trofeo de Campeones",
+      "equipo": "River Plate",
+      "era": "profesional"
+    }
+  ],
+  "internacionales": {
+    "Boca Juniors": 21,
+    "River Plate": 17,
+    "Independiente": 20,
+    "Estudiantes de La Plata": 6,
+    "Racing Club": 5,
+    "Vélez Sarsfield": 5,
+    "Lanús": 4,
+    "San Lorenzo": 3,
+    "Argentinos Juniors": 2,
+    "Arsenal": 2,
+    "Defensa y Justicia": 2,
+    "Rosario Central": 1,
+    "Talleres de Córdoba": 1
+  },
+  "fuentes": {
+    "primera": "https://www.afa.com.ar/bundeslaender/pages/campeones-de-primera-division",
+    "nacional": "https://www.diariouno.com.ar/ovacion/futbol/todos-los-campeones-la-primera-nacional-n1238306",
+    "nacionalActual": "https://futbolar.com.ar/campeones-nacional.html",
+    "internacionales": "https://www.mdzol.com/deportes/2026/11/21/boca-rey-de-copas-asi-quedo-la-tabla-de-titulos-internacionales-en-sudamerica-1997060.html",
+    "rioplatenses": "https://es.wikipedia.org/wiki/Campeonatos_rioplatenses_de_f%C3%BAtbol",
+    "godoy": "https://www.afa.com.ar/es/posts/godoy-cruz-se-consagro-campeon-de-la-primera-nacional",
+    "madryn": "https://www.afa.com.ar/es/posts/deportivo-madryn-logro-el-ascenso-a-la-liga-profesional-de-futbol"
+  },
+  "notas": [
+    "English High School (1900) se contabiliza como Alumni, su continuador deportivo.",
+    "Las ligas amateur y profesional coexistieron de 1931 a 1934. Se respeta la clasificación de AFA.",
+    "No se cuentan ascensos sin campeonato ni títulos de categorías inferiores en el total de Primera.",
+    "Las copas rioplatenses oficiales profesionales se incluyen; se excluyen las que quedaron inconclusas.",
+    "Las ediciones se identifican por temporada, no necesariamente por año de disputa. El palmarés no se actualiza automáticamente."
+  ]
+}
