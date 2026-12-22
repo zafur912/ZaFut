@@ -1,4 +1,3 @@
-"""Genera los JSON de ZaFut para GitHub Pages (sin dependencias externas)."""
 import datetime as dt
 import json
 import pathlib
