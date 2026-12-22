@@ -1,0 +1,526 @@
+{
+  "fuentes": [
+    "https://github.com/futbol-argentino/futbol-argentino/blob/main/Escudos.csv",
+    "https://commons.wikimedia.org/",
+    "https://doctorcarluccio.blogspot.com/2018/04/campana-de-saint-andrews-en-1894.html?m=0",
+    "https://lomasac.com.ar/el-club/"
+  ],
+  "clubes": {
+    "9 de Julio de Rafaela": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/9_de_julio.png"
+    ],
+    "Acassuso": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/acassuso.png"
+    ],
+    "Agropecuario": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/agropecuario.png"
+    ],
+    "Aldosivi": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/aldosivi.png"
+    ],
+    "All Boys": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/all_boys.png"
+    ],
+    "Almagro": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/almagro.png"
+    ],
+    "Almirante Brown": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/almirante_brown.png"
+    ],
+    "Altos Hornos Zapla": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/altos_hornos_zapla.png"
+    ],
+    "Alumni": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c7/Escudo_Alumni.png"
+    ],
+    "Alvarado": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/alvarado.png"
+    ],
+    "Argentino de Merlo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/argentino_de_merlo.png"
+    ],
+    "Argentino de Monte Maíz": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/argentino_de_monte_maiz.png"
+    ],
+    "Argentino de Quilmes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/argentino_de_quilmes.png"
+    ],
+    "Argentino de Rosario": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/argentino_de_rosario.png"
+    ],
+    "Argentinos Juniors": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/argentinos_juniors.png"
+    ],
+    "Arsenal": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/arsenal.png",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d0/Arsenal_de_Sarand%C3%AD.png"
+    ],
+    "Atenas de Río Cuarto": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atenas_de_rio_cuarto.png"
+    ],
+    "Atlanta": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atlanta.png"
+    ],
+    "Atlas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atlas.png"
+    ],
+    "Atlético Escobar": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atletico_escobar.png"
+    ],
+    "Atlético Tucumán": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atletico_tucuman.png"
+    ],
+    "Atlético de Rafaela": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/atletico_rafaela.png"
+    ],
+    "Banfield": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/banfield.png"
+    ],
+    "Barracas Central": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/barracas_central.png"
+    ],
+    "Barrancas FC": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/barrancas.png"
+    ],
+    "Bartolomé Mitre": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/bartolome_mitre.png"
+    ],
+    "Belgrano": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/belgrano.png"
+    ],
+    "Belgrano Athletic": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/a6/Escudo_de_Belgrano_Athletic_Club.svg"
+    ],
+    "Berazategui": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/berazategui.png"
+    ],
+    "Boca Juniors": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/boca_juniors.png"
+    ],
+    "Boca Unidos": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/boca_unidos.png"
+    ],
+    "Brown de Adrogué": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/brown_de_adrogue.png"
+    ],
+    "Camioneros": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/camioneros.png"
+    ],
+    "Cañuelas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/ca%C3%B1uelas.png"
+    ],
+    "Central Ballester": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/central_ballester.png"
+    ],
+    "Central Córdoba (Rosario)": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/central_cordoba_de_rosario.png",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3b/Central_C%C3%B3rdoba_Rosario_Escudo.svg"
+    ],
+    "Central Córdoba (Santiago del Estero)": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/central_cordoba_sde.png"
+    ],
+    "Central Norte": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/central_norte.png"
+    ],
+    "Centro Español": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/centro_espa%C3%B1ol.png"
+    ],
+    "Chacarita Juniors": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/chacarita_juniors.png"
+    ],
+    "Chaco For Ever": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/chaco_for_ever.png"
+    ],
+    "Cipolletti": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/cipolletti.png"
+    ],
+    "Ciudad de Bolívar": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/ciudad_bolivar.png"
+    ],
+    "Claypole": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/claypole.png"
+    ],
+    "Colegiales": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/colegiales.png"
+    ],
+    "Colón": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/colon.png"
+    ],
+    "Comunicaciones": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/comunicaciones.png"
+    ],
+    "Costa Brava": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/costa_brava.png"
+    ],
+    "Círculo Deportivo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/circulo_deportivo.png"
+    ],
+    "Defensa y Justicia": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensa_y_justicia.png"
+    ],
+    "Defensores Unidos": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensores_unidos.png"
+    ],
+    "Defensores de Belgrano": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensores_de_belgrano.png"
+    ],
+    "Defensores de Belgrano (Villa Ramallo)": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensores_de_belgrano_de_villa_ramallo.png"
+    ],
+    "Defensores de Cambaceres": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensores_de_cambaceres.png"
+    ],
+    "Defensores de Vilelas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/defensores_de_puerto_vilelas.png"
+    ],
+    "Deportivo Armenio": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_armenio.png"
+    ],
+    "Deportivo Español": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_espa%C3%B1ol.png"
+    ],
+    "Deportivo Laferrere": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/laferrere.png"
+    ],
+    "Deportivo Madryn": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_madryn.png"
+    ],
+    "Deportivo Maipú": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_maipu.png"
+    ],
+    "Deportivo Mandiyú": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_mandiyu.png",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5d/Deportivo_Mandiy%C3%BA.png"
+    ],
+    "Deportivo Merlo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_merlo.png"
+    ],
+    "Deportivo Morón": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_moron.png"
+    ],
+    "Deportivo Paraguayo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_paraguayo.png"
+    ],
+    "Deportivo Riestra": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_riestra.png"
+    ],
+    "Deportivo Rincón": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/deportivo_rincon.png"
+    ],
+    "Dock Sud": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/dock_sud.png"
+    ],
+    "Douglas Haig": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/douglas_haig.png"
+    ],
+    "El Linqueño": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/el_linque_o.png"
+    ],
+    "El Porvenir": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/el_porvenir.png"
+    ],
+    "Estrella del Sur": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/estrella_del_sur.png"
+    ],
+    "Estudiantes de Caseros": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/estudiantes_de_caseros.png"
+    ],
+    "Estudiantes de La Plata": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/estudiantes_lp.png"
+    ],
+    "Estudiantes de Río Cuarto": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/estudiantes_rc.png",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/Escudo_de_la_Asociaci%C3%B3n_Atl%C3%A9tica_Estudiantes_de_R%C3%ADo_Cuarto.jpg"
+    ],
+    "Estudiantil Porteño": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/estudiantil_porte%C3%B1o.png",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6c/Escudo_de_Estudiantil_Porte%C3%B1o.png"
+    ],
+    "Excursionistas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/excursionistas.png"
+    ],
+    "FADEP": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/fundacion_amigos_por_el_deporte.png"
+    ],
+    "Ferro Carril Oeste": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/ferro_carril_oeste.png"
+    ],
+    "Flandria": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/flandria.png"
+    ],
+    "Fénix": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/fenix.png"
+    ],
+    "General Lamadrid": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/general_lamadrid.png"
+    ],
+    "Germinal": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/germinal.png"
+    ],
+    "Gimnasia de Chivilcoy": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/gimnasia_de_chivilcoy.png"
+    ],
+    "Gimnasia de Concepción del Uruguay": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/Gimnasia_de_Concepcion_del_Uruguay.png"
+    ],
+    "Gimnasia de Jujuy": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/gimnasia_de_jujuy.png"
+    ],
+    "Gimnasia de Mendoza": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/gimnasia_de_mendoza.png"
+    ],
+    "Gimnasia y Esgrima La Plata": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/gimnasia_lp.png"
+    ],
+    "Gimnasia y Tiro de Salta": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/gimnasia_y_tiro.png"
+    ],
+    "Godoy Cruz": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/godoy_cruz.png"
+    ],
+    "Guillermo Brown": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/guillermo_brown.png"
+    ],
+    "Güemes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/guemes_sde.png"
+    ],
+    "Huracán": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/huracan.png"
+    ],
+    "Huracán Corrientes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/huracan_corrientes.png",
+      "https://upload.wikimedia.org/wikipedia/commons/d/db/Club_Atl%C3%A9tico_Hurac%C3%A1n_Corrientes.png"
+    ],
+    "Huracán Las Heras": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/huracan_las_heras.png"
+    ],
+    "Huracán de Ingeniero White": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/huracan_de_ingeniero_white.png"
+    ],
+    "Independiente": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/independiente.png"
+    ],
+    "Independiente Rivadavia": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/independiente_rivadavia.png"
+    ],
+    "Independiente de Chivilcoy": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/independiente_de_chivilcoy.png"
+    ],
+    "Instituto": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/instituto.png"
+    ],
+    "Ituzaingó": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/ituzaingo.png"
+    ],
+    "Justo José de Urquiza": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/jj_urquiza.png"
+    ],
+    "Juventud Antoniana": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/juventud_antoniana.png"
+    ],
+    "Juventud Unida": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/juventud_unida_de_san_miguel.png"
+    ],
+    "Juventud Unida Universitario": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/juventud_unida_universitario.png"
+    ],
+    "Juventud Unida de Gualeguaychú": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/juventud_unida_de_gualeguaychu.png"
+    ],
+    "Kimberley": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/kimberley.png"
+    ],
+    "Lanús": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/lanus.png"
+    ],
+    "Leandro N. Alem": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/leandro_n_alem.png"
+    ],
+    "Leones de Rosario": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/leones_de_rosario.png"
+    ],
+    "Liniers": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/liniers.png"
+    ],
+    "Lomas Academy": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lomas_ac_newlogo.png"
+    ],
+    "Lomas Athletic": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lomas_ac_newlogo.png"
+    ],
+    "Los Andes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/los_andes.png"
+    ],
+    "Lugano": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/lugano.png"
+    ],
+    "Luján": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/lujan.png"
+    ],
+    "Mercedes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/mercedes.png"
+    ],
+    "Midland": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/midland.png"
+    ],
+    "Mitre de Santiago del Estero": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/mitre_sde.png"
+    ],
+    "Muñiz": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/mu%C3%B1iz.png"
+    ],
+    "Newell's Old Boys": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/newells.png"
+    ],
+    "Nueva Chicago": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/nueva_chicago.png"
+    ],
+    "Olimpo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/olimpo.png"
+    ],
+    "Pacífico de General Alvear": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/pacifico.png"
+    ],
+    "Patronato": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/patronato.png"
+    ],
+    "Platense": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/platense.png"
+    ],
+    "Porteño": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/porte%C3%B1o.png",
+      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Escudo-porte%C3%B1o.png"
+    ],
+    "Puerto Nuevo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/puerto_nuevo.png"
+    ],
+    "Quilmes": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/quilmes.png"
+    ],
+    "Racing Club": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/racing_club.png"
+    ],
+    "Racing de Córdoba": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/racing_de_cordoba.png"
+    ],
+    "Real Pilar": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/real_pilar.png"
+    ],
+    "River Plate": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/river_plate.png"
+    ],
+    "Rosario Central": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/rosario_central.png"
+    ],
+    "Sacachispas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sacachispas.png"
+    ],
+    "Saint Andrew's": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXOWorF67VRlEF4iQaipiKqZ9av2AB8Y3_si5nNcbuIoTJwiTGvW9cmsg2QIf74DDHFszWBYXE8qpqutyE5m3yggcphyKJr1xIBc32XizXiN_Hd08hU5NmxNkOQPF1ACe-l6Gdpcp7zfY/s320/Saint%2BAndrews.jpg"
+    ],
+    "San Lorenzo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_lorenzo.png"
+    ],
+    "San Martín de Burzaco": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_martin_de_burzaco.png"
+    ],
+    "San Martín de Formosa": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_martin_de_formosa.png"
+    ],
+    "San Martín de Mendoza": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_martin_de_mendoza.png"
+    ],
+    "San Martín de San Juan": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_martin_sj.png"
+    ],
+    "San Martín de Tucumán": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_martin_tucuman.png"
+    ],
+    "San Miguel": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_miguel.png"
+    ],
+    "San Telmo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/san_telmo.png"
+    ],
+    "Santamarina": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/santamarina.png"
+    ],
+    "Sarmiento de Junín": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sarmiento.png"
+    ],
+    "Sarmiento de La Banda": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sarmiento_la_banda.png"
+    ],
+    "Sarmiento de Resistencia": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sarmiento_de_resistencia.png"
+    ],
+    "Sol de América": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sol_de_america.png"
+    ],
+    "Sol de Mayo": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sol_de_mayo.png"
+    ],
+    "Sportivo Barracas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sportivo_barracas.png"
+    ],
+    "Sportivo Belgrano": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sportivo_belgrano.png"
+    ],
+    "Sportivo Italiano": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sportivo_italiano.png"
+    ],
+    "Sportivo Las Parejas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/sportivo_las_parejas.png"
+    ],
+    "Talleres de Córdoba": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/talleres.png"
+    ],
+    "Talleres de Remedios de Escalada": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/talleres_rde.png"
+    ],
+    "Temperley": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/temperley.png"
+    ],
+    "Tigre": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/tigre.png"
+    ],
+    "Tiro Federal de Rosario": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/tiro_federal.png"
+    ],
+    "Tristán Suárez": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/tristan_suarez.png"
+    ],
+    "Tucumán Central": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/tucuman_central.png"
+    ],
+    "UAI Urquiza": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/uai_urquiza.png"
+    ],
+    "Unión": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/union.png"
+    ],
+    "Victoriano Arenas": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/victoriano_arenas.png"
+    ],
+    "Villa Dálmine": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/villa_dalmine.png"
+    ],
+    "Villa Mitre": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/villa_mitre.png"
+    ],
+    "Villa San Carlos": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/villa_san_carlos.png"
+    ],
+    "Vélez Sarsfield": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/velez_sarsfield.png"
+    ],
+    "Yupanqui": [
+      "https://raw.githubusercontent.com/futbol-argentino/futbol-argentino/main/escudos/yupanqui.png"
+    ]
+  },
+  "sin_identificar": [],
+  "notas": {
+    "Lomas Academy": "Segundo equipo de Lomas Athletic; se utiliza el escudo institucional, no se ha verificado uno propio de 1896.",
+    "Saint Andrew's": "Representación histórica publicada en Pura historia futbolera; se recorta el emblema, no se trata de una fotografía del escudo original."
+  }
+}
