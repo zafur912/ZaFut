@@ -1,0 +1,250 @@
+{
+  "rosters": {
+    "hc": [
+      "Boca Juniors",
+      "Rosario Central",
+      "Argentinos Juniors",
+      "Independiente Rivadavia",
+      "Gimnasia y Esgrima La Plata",
+      "Vélez Sarsfield",
+      "River Plate",
+      "Instituto",
+      "Lanús",
+      "Belgrano",
+      "Estudiantes de La Plata",
+      "Barracas Central",
+      "Defensa y Justicia",
+      "Independiente",
+      "Huracán",
+      "Unión",
+      "Gimnasia de Mendoza",
+      "San Lorenzo",
+      "Sarmiento de Junín",
+      "Tigre",
+      "Talleres de Córdoba",
+      "Newell's Old Boys",
+      "Racing Club",
+      "Platense",
+      "Banfield",
+      "Atlético Tucumán",
+      "Central Córdoba (Santiago del Estero)",
+      "Deportivo Riestra",
+      "Godoy Cruz",
+      "Deportivo Madryn"
+    ],
+    "ebj": [
+      "All Boys",
+      "Atlanta",
+      "Defensores de Belgrano",
+      "Ferro Carril Oeste",
+      "Almagro",
+      "Almirante Brown",
+      "Chacarita Juniors",
+      "Colegiales",
+      "Deportivo Morón",
+      "Estudiantes de Caseros",
+      "Midland",
+      "Los Andes",
+      "Quilmes",
+      "San Telmo",
+      "Temperley",
+      "Tristán Suárez",
+      "Excursionistas",
+      "Arsenal",
+      "Mitre de Santiago del Estero",
+      "Gimnasia de Jujuy",
+      "Gimnasia y Tiro de Salta",
+      "Central Norte",
+      "San Martín de Tucumán",
+      "Chaco For Ever",
+      "San Martín de Formosa",
+      "Aldosivi",
+      "Agropecuario",
+      "Ciudad de Bolívar",
+      "Racing de Córdoba",
+      "Estudiantes de Río Cuarto",
+      "Atlético de Rafaela",
+      "Colón",
+      "Patronato",
+      "Deportivo Maipú",
+      "San Martín de San Juan",
+      "Cipolletti"
+    ],
+    "fahh": [
+      "Acassuso",
+      "Argentino de Merlo",
+      "Argentino de Quilmes",
+      "Berazategui",
+      "Brown de Adrogué",
+      "Comunicaciones",
+      "Defensores Unidos",
+      "Deportivo Armenio",
+      "Camioneros",
+      "Deportivo Laferrere",
+      "Deportivo Merlo",
+      "Dock Sud",
+      "Flandria",
+      "Liniers",
+      "Luján",
+      "Nueva Chicago",
+      "Real Pilar",
+      "San Martín de Burzaco",
+      "San Miguel",
+      "Sportivo Italiano",
+      "Talleres de Remedios de Escalada",
+      "Villa Dálmine",
+      "Villa San Carlos"
+    ],
+    "fahi": [
+      "9 de Julio de Rafaela",
+      "Atlético Escobar",
+      "Defensores de Belgrano (Villa Ramallo)",
+      "Douglas Haig",
+      "El Linqueño",
+      "Gimnasia de Chivilcoy",
+      "Gimnasia de Concepción del Uruguay",
+      "Independiente de Chivilcoy",
+      "Sportivo Belgrano",
+      "Sportivo Las Parejas",
+      "Bartolomé Mitre",
+      "Boca Unidos",
+      "Defensores de Vilelas",
+      "Juventud Antoniana",
+      "Güemes",
+      "Sarmiento de La Banda",
+      "Sol de América",
+      "Argentino de Monte Maíz",
+      "Atenas de Río Cuarto",
+      "Costa Brava",
+      "Deportivo Rincón",
+      "FADEP",
+      "Huracán Las Heras",
+      "Juventud Unida Universitario",
+      "San Martín de Mendoza",
+      "Alvarado",
+      "Círculo Deportivo",
+      "Germinal",
+      "Guillermo Brown",
+      "Kimberley",
+      "Olimpo",
+      "Villa Mitre",
+      "Huracán de Ingeniero White",
+      "Altos Hornos Zapla",
+      "Pacífico de General Alvear",
+      "Juventud Unida de Gualeguaychú"
+    ],
+    "ffjb": [
+      "Ituzaingó",
+      "UAI Urquiza",
+      "Barrancas FC",
+      "Argentino de Rosario",
+      "Atlas",
+      "Cañuelas",
+      "Central Ballester",
+      "Central Córdoba (Rosario)",
+      "Centro Español",
+      "Claypole",
+      "Defensores de Cambaceres",
+      "Deportivo Español",
+      "Deportivo Paraguayo",
+      "El Porvenir",
+      "Estrella del Sur",
+      "Fénix",
+      "General Lamadrid",
+      "Justo José de Urquiza",
+      "Juventud Unida",
+      "Leandro N. Alem",
+      "Leones de Rosario",
+      "Lugano",
+      "Mercedes",
+      "Puerto Nuevo",
+      "Sacachispas",
+      "Sportivo Barracas",
+      "Victoriano Arenas",
+      "Yupanqui"
+    ]
+  },
+  "movimientos": {
+    "hc": {
+      "campeones": {
+        "Apertura": "Belgrano",
+        "Clausura": "River Plate",
+        "Campeón de Liga": "Boca Juniors"
+      },
+      "ascendidos": [
+        "Godoy Cruz",
+        "Deportivo Madryn"
+      ],
+      "descendidos": [
+        "Estudiantes de Río Cuarto",
+        "Aldosivi"
+      ]
+    },
+    "ebj": {
+      "campeones": {
+        "Campeón": "Godoy Cruz",
+        "Ganador del Reducido": "Deportivo Madryn"
+      },
+      "ascendidos": [
+        "Godoy Cruz",
+        "Deportivo Madryn"
+      ],
+      "descendidos": [
+        "Acassuso",
+        "San Miguel",
+        "Nueva Chicago",
+        "Güemes"
+      ]
+    },
+    "fahh": {
+      "campeones": {
+        "Campeón": "Excursionistas",
+        "Ganador del Reducido": "Arsenal"
+      },
+      "ascendidos": [
+        "Excursionistas",
+        "Arsenal"
+      ],
+      "descendidos": [
+        "Ituzaingó",
+        "UAI Urquiza"
+      ]
+    },
+    "fahi": {
+      "campeones": {
+        "Campeón": "San Martín de Formosa",
+        "Ganador de la Reválida": "Cipolletti"
+      },
+      "ascendidos": [
+        "San Martín de Formosa",
+        "Cipolletti"
+      ],
+      "descendidos": [
+        "Santamarina",
+        "Sarmiento de Resistencia",
+        "Sol de Mayo",
+        "Tucumán Central"
+      ]
+    },
+    "ffjb": {
+      "campeones": {
+        "Campeón": "Luján",
+        "Ganador del Reducido": "Berazategui"
+      },
+      "ascendidos": [
+        "Luján",
+        "Berazategui"
+      ],
+      "descendidos": [
+        "Muñiz"
+      ]
+    }
+  },
+  "fuentes": {
+    "hc": "https://www.lpf.org.ar/notas/institucional/2026/10/29/alternativa-superadora-anual/",
+    "ebj": "https://www.elliberal.com.ar/nota/101814/2026/12/tras-el-descenso-de-guemes-mitre-sera-el-unico-santiagueno-en-la-primera-nacional--los-36-equipos-confirmados",
+    "fahh": "https://es.wikipedia.org/wiki/Primera_B_(Argentina)",
+    "fahi": "https://www.mejorinformado.com/deportes/torneo-federal-deportivo-rincon-conocen-36-equipos-jugaran-2027_1797886582",
+    "ffjb": "https://alsurweb.ar/futbol-de-ascenso-estrella-del-sur-se-prepara-para-su-tercer-ano-en-la-primera-c-y-mira-de-reojo-el-mapa-de-2027/"
+  }
+}

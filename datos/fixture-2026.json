@@ -1,0 +1,2470 @@
+{
+  "Apertura": {
+    "Fecha 1": [
+      [
+        "Aldosivi",
+        "0 - 0",
+        "Defensa y Justicia"
+      ],
+      [
+        "Banfield",
+        "1 - 1",
+        "Huracán"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Unión",
+        "0 - 0",
+        "Platense"
+      ],
+      [
+        "Instituto",
+        "0 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Independiente",
+        "1 - 1",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "San Lorenzo",
+        "2 - 3",
+        "Lanús"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 1",
+        "Newell's Old Boys"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Barracas Central",
+        "0 - 1",
+        "River Plate"
+      ],
+      [
+        "Rosario Central",
+        "1 - 2",
+        "Belgrano"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 1",
+        "Racing Club"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Tigre",
+        "2 - 0",
+        "Estudiantes de Río Cuarto"
+      ]
+    ],
+    "Fecha 2": [
+      [
+        "Platense",
+        "2 - 1",
+        "Instituto"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "0 - 1",
+        "San Lorenzo"
+      ],
+      [
+        "Huracán",
+        "1 - 2",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 1",
+        "Independiente"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Aldosivi",
+        "0 - 0",
+        "Barracas Central"
+      ],
+      [
+        "River Plate",
+        "2 - 0",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "2 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Racing Club",
+        "1 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 0",
+        "Argentinos Juniors"
+      ],
+      [
+        "Belgrano",
+        "1 - 1",
+        "Tigre"
+      ],
+      [
+        "Lanús",
+        "2 - 1",
+        "Unión"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 0",
+        "Banfield"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 1",
+        "Defensa y Justicia"
+      ]
+    ],
+    "Fecha 3": [
+      [
+        "Independiente",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Talleres de Córdoba",
+        "1 - 2",
+        "Platense"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 1",
+        "Huracán"
+      ],
+      [
+        "Barracas Central",
+        "1 - 1",
+        "Deportivo Riestra"
+      ],
+      [
+        "Boca Juniors",
+        "2 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Rosario Central",
+        "0 - 0",
+        "River Plate"
+      ],
+      [
+        "Argentinos Juniors",
+        "0 - 0",
+        "Belgrano"
+      ],
+      [
+        "Tigre",
+        "3 - 1",
+        "Racing Club"
+      ],
+      [
+        "Unión",
+        "4 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "3 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Defensa y Justicia",
+        "0 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Banfield",
+        "2 - 1",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 1",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Instituto",
+        "2 - 2",
+        "Lanús"
+      ]
+    ],
+    "Fecha 4": [
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 0",
+        "Unión"
+      ],
+      [
+        "Aldosivi",
+        "1 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Belgrano",
+        "1 - 0",
+        "Banfield"
+      ],
+      [
+        "Newell's Old Boys",
+        "2 - 3",
+        "Defensa y Justicia"
+      ],
+      [
+        "River Plate",
+        "1 - 4",
+        "Tigre"
+      ],
+      [
+        "Racing Club",
+        "2 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 0",
+        "Instituto"
+      ],
+      [
+        "Huracán",
+        "1 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Platense",
+        "0 - 1",
+        "Independiente"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Barracas Central",
+        "2 - 0",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Lanús",
+        "1 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "1 - 0",
+        "Deportivo Riestra"
+      ]
+    ],
+    "Fecha 5": [
+      [
+        "Argentinos Juniors",
+        "1 - 0",
+        "River Plate"
+      ],
+      [
+        "Tigre",
+        "1 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Independiente",
+        "2 - 0",
+        "Lanús"
+      ],
+      [
+        "Unión",
+        "0 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Banfield",
+        "0 - 2",
+        "Racing Club"
+      ],
+      [
+        "Huracán",
+        "1 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Atlético Tucumán",
+        "4 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Independiente Rivadavia",
+        "0 - 1",
+        "Belgrano"
+      ],
+      [
+        "Boca Juniors",
+        "0 - 0",
+        "Platense"
+      ],
+      [
+        "Rosario Central",
+        "2 - 0",
+        "Barracas Central"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "0 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Instituto",
+        "2 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Deportivo Riestra",
+        "1 - 1",
+        "Newell's Old Boys"
+      ]
+    ],
+    "Fecha 6": [
+      [
+        "Boca Juniors",
+        "0 - 0",
+        "Racing Club"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "0 - 1",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Rosario Central",
+        "0 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "1 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Belgrano"
+      ],
+      [
+        "Instituto",
+        "2 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Banfield",
+        "3 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 0",
+        "Tigre"
+      ],
+      [
+        "Platense",
+        "1 - 0",
+        "Barracas Central"
+      ],
+      [
+        "Independiente Rivadavia",
+        "3 - 2",
+        "Independiente"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 0",
+        "Huracán"
+      ],
+      [
+        "San Lorenzo",
+        "2 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Unión",
+        "1 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "River Plate"
+      ],
+      [
+        "Argentinos Juniors",
+        "2 - 1",
+        "Lanús"
+      ]
+    ],
+    "Fecha 7": [
+      [
+        "Belgrano",
+        "3 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "2 - 0",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 1",
+        "Independiente"
+      ],
+      [
+        "Platense",
+        "0 - 0",
+        "Defensa y Justicia"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 1",
+        "Instituto"
+      ],
+      [
+        "Barracas Central",
+        "2 - 1",
+        "Tigre"
+      ],
+      [
+        "Newell's Old Boys",
+        "0 - 2",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Vélez Sarsfield",
+        "0 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "1 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "2 - 0",
+        "Huracán"
+      ],
+      [
+        "River Plate",
+        "3 - 1",
+        "Banfield"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 3",
+        "Unión"
+      ],
+      [
+        "Racing Club",
+        "1 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Lanús",
+        "0 - 3",
+        "Boca Juniors"
+      ],
+      [
+        "Aldosivi",
+        "0 - 2",
+        "Argentinos Juniors"
+      ]
+    ],
+    "Fecha 8": [
+      [
+        "Boca Juniors",
+        "1 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Independiente",
+        "2 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Newell's Old Boys",
+        "0 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Tigre",
+        "2 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Lanús"
+      ],
+      [
+        "Instituto",
+        "1 - 2",
+        "Unión"
+      ],
+      [
+        "Banfield",
+        "2 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "0 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Independiente Rivadavia",
+        "1 - 1",
+        "River Plate"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 0",
+        "Platense"
+      ],
+      [
+        "Huracán",
+        "3 - 1",
+        "Belgrano"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 3",
+        "Racing Club"
+      ]
+    ],
+    "Fecha 9": [
+      [
+        "Barracas Central",
+        "1 - 2",
+        "Banfield"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 2",
+        "Boca Juniors"
+      ],
+      [
+        "Lanús",
+        "0 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Platense",
+        "0 - 2",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 2",
+        "Independiente"
+      ],
+      [
+        "Unión",
+        "1 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Aldosivi",
+        "1 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Belgrano",
+        "4 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "River Plate",
+        "0 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Rosario Central",
+        "1 - 1",
+        "Tigre"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 0",
+        "Argentinos Juniors"
+      ],
+      [
+        "Racing Club",
+        "0 - 0",
+        "Huracán"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 2",
+        "Instituto"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "2 - 1",
+        "Defensa y Justicia"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 1",
+        "Newell's Old Boys"
+      ]
+    ],
+    "Fecha 10": [
+      [
+        "Independiente",
+        "4 - 4",
+        "Unión"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 1",
+        "Platense"
+      ],
+      [
+        "Sarmiento de Junín",
+        "0 - 0",
+        "Racing Club"
+      ],
+      [
+        "Tigre",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Argentinos Juniors",
+        "0 - 0",
+        "Rosario Central"
+      ],
+      [
+        "Banfield",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 1",
+        "San Lorenzo"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Independiente Rivadavia",
+        "1 - 2",
+        "Barracas Central"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 1",
+        "Belgrano"
+      ],
+      [
+        "Huracán",
+        "1 - 2",
+        "River Plate"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 0",
+        "Instituto"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "0 - 1",
+        "Lanús"
+      ]
+    ],
+    "Fecha 11": [
+      [
+        "Platense",
+        "0 - 2",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Rosario Central",
+        "2 - 1",
+        "Banfield"
+      ],
+      [
+        "Belgrano",
+        "0 - 0",
+        "Talleres de Córdoba"
+      ],
+      [
+        "River Plate",
+        "2 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Tigre",
+        "1 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Unión",
+        "1 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 3",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Aldosivi",
+        "0 - 0",
+        "Huracán"
+      ],
+      [
+        "Barracas Central",
+        "2 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "San Lorenzo",
+        "2 - 5",
+        "Defensa y Justicia"
+      ],
+      [
+        "Instituto",
+        "2 - 1",
+        "Independiente"
+      ],
+      [
+        "Racing Club",
+        "2 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 2",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Lanús",
+        "5 - 0",
+        "Newell's Old Boys"
+      ]
+    ],
+    "Fecha 12": [
+      [
+        "Banfield",
+        "1 - 0",
+        "Tigre"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 0",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Belgrano",
+        "1 - 2",
+        "Racing Club"
+      ],
+      [
+        "Independiente",
+        "1 - 2",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Vélez Sarsfield",
+        "0 - 1",
+        "Lanús"
+      ],
+      [
+        "Defensa y Justicia",
+        "2 - 0",
+        "Unión"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 0",
+        "Platense"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 2",
+        "River Plate"
+      ],
+      [
+        "Boca Juniors",
+        "2 - 0",
+        "Instituto"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 0",
+        "Rosario Central"
+      ],
+      [
+        "Huracán",
+        "0 - 0",
+        "Barracas Central"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "5 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Deportivo Riestra",
+        "1 - 1",
+        "San Lorenzo"
+      ]
+    ],
+    "Fecha 13": [
+      [
+        "Lanús",
+        "0 - 0",
+        "Platense"
+      ],
+      [
+        "Barracas Central",
+        "1 - 2",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Tigre",
+        "0 - 2",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "3 - 2",
+        "Vélez Sarsfield"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Unión",
+        "2 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Aldosivi",
+        "0 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Independiente",
+        "1 - 0",
+        "Racing Club"
+      ],
+      [
+        "Rosario Central",
+        "2 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 3",
+        "Newell's Old Boys"
+      ],
+      [
+        "River Plate",
+        "3 - 0",
+        "Belgrano"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "0 - 3",
+        "Huracán"
+      ],
+      [
+        "Argentinos Juniors",
+        "3 - 2",
+        "Banfield"
+      ],
+      [
+        "Instituto",
+        "2 - 0",
+        "Defensa y Justicia"
+      ]
+    ],
+    "Fecha 14": [
+      [
+        "Belgrano",
+        "1 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "1 - 2",
+        "Barracas Central"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 1",
+        "Independiente"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "2 - 1",
+        "Unión"
+      ],
+      [
+        "Independiente Rivadavia",
+        "3 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 1",
+        "Instituto"
+      ],
+      [
+        "Huracán",
+        "3 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Newell's Old Boys",
+        "0 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Platense",
+        "1 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 0",
+        "Tigre"
+      ],
+      [
+        "Racing Club",
+        "0 - 2",
+        "River Plate"
+      ],
+      [
+        "Lanús",
+        "1 - 0",
+        "Banfield"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 2",
+        "Talleres de Córdoba"
+      ]
+    ],
+    "Fecha 15": [
+      [
+        "Unión",
+        "2 - 3",
+        "Newell's Old Boys"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 0",
+        "Atlético Tucumán"
+      ],
+      [
+        "Independiente",
+        "3 - 1",
+        "Defensa y Justicia"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "1 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Instituto",
+        "0 - 1",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Aldosivi",
+        "1 - 1",
+        "Racing Club"
+      ],
+      [
+        "River Plate",
+        "0 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Rosario Central",
+        "2 - 1",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Banfield",
+        "0 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Barracas Central",
+        "0 - 0",
+        "Belgrano"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "4 - 3",
+        "Platense"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 0",
+        "Lanús"
+      ],
+      [
+        "San Lorenzo",
+        "0 - 0",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Tigre",
+        "1 - 1",
+        "Huracán"
+      ]
+    ],
+    "Fecha 16": [
+      [
+        "Defensa y Justicia",
+        "0 - 4",
+        "Boca Juniors"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "1 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Lanús",
+        "0 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Platense",
+        "0 - 1",
+        "San Lorenzo"
+      ],
+      [
+        "Deportivo Riestra",
+        "2 - 0",
+        "Independiente"
+      ],
+      [
+        "Racing Club",
+        "1 - 1",
+        "Barracas Central"
+      ],
+      [
+        "River Plate",
+        "3 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 0",
+        "Tigre"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "0 - 0",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Belgrano",
+        "0 - 1",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 1",
+        "Instituto"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 1",
+        "Banfield"
+      ],
+      [
+        "Independiente Rivadavia",
+        "5 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Huracán",
+        "1 - 2",
+        "Argentinos Juniors"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 2",
+        "Unión"
+      ]
+    ]
+  },
+  "Clausura": {
+    "Fecha 1": [
+      [
+        "Belgrano",
+        "2 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 3",
+        "Argentinos Juniors"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Huracán",
+        "1 - 0",
+        "Banfield"
+      ],
+      [
+        "Platense",
+        "2 - 2",
+        "Unión"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "Instituto"
+      ],
+      [
+        "Racing Club",
+        "2 - 1",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "1 - 0",
+        "Tigre"
+      ],
+      [
+        "Lanús",
+        "1 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 0",
+        "Talleres de Córdoba"
+      ],
+      [
+        "River Plate",
+        "0 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "0 - 2",
+        "Independiente"
+      ],
+      [
+        "Deportivo Riestra",
+        "3 - 0",
+        "Boca Juniors"
+      ]
+    ],
+    "Fecha 2": [
+      [
+        "Argentinos Juniors",
+        "3 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Banfield",
+        "3 - 2",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Rosario Central",
+        "0 - 0",
+        "Racing Club"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Barracas Central",
+        "1 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "1 - 0",
+        "River Plate"
+      ],
+      [
+        "Defensa y Justicia",
+        "2 - 1",
+        "Deportivo Riestra"
+      ],
+      [
+        "Instituto",
+        "2 - 1",
+        "Platense"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 2",
+        "Atlético Tucumán"
+      ],
+      [
+        "Independiente",
+        "1 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Talleres de Córdoba",
+        "1 - 3",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 1",
+        "Huracán"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Tigre",
+        "0 - 0",
+        "Belgrano"
+      ],
+      [
+        "Unión",
+        "2 - 1",
+        "Lanús"
+      ]
+    ],
+    "Fecha 3": [
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 0",
+        "Banfield"
+      ],
+      [
+        "Belgrano",
+        "0 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "2 - 0",
+        "Unión"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "3 - 0",
+        "Defensa y Justicia"
+      ],
+      [
+        "Racing Club",
+        "1 - 3",
+        "Tigre"
+      ],
+      [
+        "Aldosivi",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Lanús",
+        "0 - 1",
+        "Instituto"
+      ],
+      [
+        "Newell's Old Boys",
+        "2 - 2",
+        "Boca Juniors"
+      ],
+      [
+        "River Plate",
+        "0 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Huracán",
+        "0 - 0",
+        "Atlético Tucumán"
+      ],
+      [
+        "Platense",
+        "0 - 4",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "Independiente"
+      ]
+    ],
+    "Fecha 4": [
+      [
+        "Rosario Central",
+        "2 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 1",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Independiente",
+        "0 - 1",
+        "Platense"
+      ],
+      [
+        "Tigre",
+        "1 - 0",
+        "River Plate"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 2",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Deportivo Riestra",
+        "2 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Instituto",
+        "1 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Argentinos Juniors",
+        "2 - 1",
+        "Racing Club"
+      ],
+      [
+        "San Lorenzo",
+        "0 - 2",
+        "Huracán"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 0",
+        "Barracas Central"
+      ],
+      [
+        "Defensa y Justicia",
+        "2 - 1",
+        "Newell's Old Boys"
+      ],
+      [
+        "Banfield",
+        "0 - 2",
+        "Belgrano"
+      ],
+      [
+        "Unión",
+        "1 - 2",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 3",
+        "Lanús"
+      ]
+    ],
+    "Fecha 5": [
+      [
+        "Racing Club",
+        "0 - 1",
+        "Banfield"
+      ],
+      [
+        "Aldosivi",
+        "0 - 0",
+        "Tigre"
+      ],
+      [
+        "Belgrano",
+        "2 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Newell's Old Boys",
+        "2 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Platense",
+        "1 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Unión"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "4 - 0",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Barracas Central",
+        "0 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 1",
+        "Instituto"
+      ],
+      [
+        "River Plate",
+        "2 - 0",
+        "Argentinos Juniors"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 0",
+        "Huracán"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "3 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Lanús",
+        "1 - 3",
+        "Independiente"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 1",
+        "Defensa y Justicia"
+      ]
+    ],
+    "Fecha 6": [
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Aldosivi",
+        "1 - 3",
+        "Unión"
+      ],
+      [
+        "Huracán",
+        "0 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Independiente",
+        "0 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Newell's Old Boys",
+        "2 - 1",
+        "Banfield"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 0",
+        "Instituto"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 3",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Barracas Central",
+        "1 - 2",
+        "Platense"
+      ],
+      [
+        "Belgrano",
+        "1 - 2",
+        "Defensa y Justicia"
+      ],
+      [
+        "River Plate",
+        "2 - 2",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Sarmiento de Junín",
+        "2 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Racing Club",
+        "1 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "Lanús",
+        "1 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Tigre",
+        "2 - 1",
+        "Central Córdoba (Santiago del Estero)"
+      ]
+    ],
+    "Fecha 7": [
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "Lanús"
+      ],
+      [
+        "Unión",
+        "4 - 1",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Huracán",
+        "1 - 1",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Rosario Central",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Atlético Tucumán",
+        "0 - 0",
+        "Belgrano"
+      ],
+      [
+        "Deportivo Riestra",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Argentinos Juniors",
+        "2 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Banfield",
+        "2 - 3",
+        "River Plate"
+      ],
+      [
+        "Independiente",
+        "0 - 3",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Independiente Rivadavia",
+        "3 - 1",
+        "Racing Club"
+      ],
+      [
+        "Tigre",
+        "0 - 0",
+        "Barracas Central"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "0 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 0",
+        "Platense"
+      ],
+      [
+        "Instituto",
+        "1 - 0",
+        "San Lorenzo"
+      ]
+    ],
+    "Fecha 8": [
+      [
+        "Estudiantes de Río Cuarto",
+        "0 - 2",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Belgrano",
+        "1 - 1",
+        "Huracán"
+      ],
+      [
+        "Platense",
+        "1 - 1",
+        "Deportivo Riestra"
+      ],
+      [
+        "Aldosivi",
+        "3 - 1",
+        "Banfield"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "2 - 2",
+        "Boca Juniors"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 1",
+        "Tigre"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 1",
+        "Independiente"
+      ],
+      [
+        "Lanús",
+        "1 - 0",
+        "Defensa y Justicia"
+      ],
+      [
+        "River Plate",
+        "3 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Rosario Central",
+        "1 - 1",
+        "Newell's Old Boys"
+      ],
+      [
+        "Racing Club",
+        "1 - 2",
+        "Atlético Tucumán"
+      ],
+      [
+        "Barracas Central",
+        "0 - 0",
+        "Argentinos Juniors"
+      ],
+      [
+        "Unión",
+        "3 - 2",
+        "Instituto"
+      ]
+    ],
+    "Fecha 9": [
+      [
+        "Boca Juniors",
+        "3 - 1",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Defensa y Justicia",
+        "2 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 1",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Talleres de Córdoba",
+        "2 - 1",
+        "Unión"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "2 - 1",
+        "Platense"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 2",
+        "River Plate"
+      ],
+      [
+        "Independiente Rivadavia",
+        "4 - 3",
+        "Aldosivi"
+      ],
+      [
+        "Independiente",
+        "1 - 1",
+        "San Lorenzo"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 1",
+        "Belgrano"
+      ],
+      [
+        "Huracán",
+        "2 - 1",
+        "Racing Club"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 1",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Tigre",
+        "0 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 3",
+        "Lanús"
+      ],
+      [
+        "Banfield",
+        "1 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Instituto",
+        "2 - 1",
+        "Estudiantes de Río Cuarto"
+      ]
+    ],
+    "Fecha 10": [
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "2 - 2",
+        "Defensa y Justicia"
+      ],
+      [
+        "Racing Club",
+        "3 - 1",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "0 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Unión",
+        "1 - 2",
+        "Independiente"
+      ],
+      [
+        "Instituto",
+        "3 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 2",
+        "Banfield"
+      ],
+      [
+        "River Plate",
+        "1 - 2",
+        "Huracán"
+      ],
+      [
+        "Platense",
+        "0 - 1",
+        "Newell's Old Boys"
+      ],
+      [
+        "San Lorenzo",
+        "0 - 2",
+        "Boca Juniors"
+      ],
+      [
+        "Rosario Central",
+        "1 - 0",
+        "Argentinos Juniors"
+      ],
+      [
+        "Belgrano",
+        "2 - 1",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Vélez Sarsfield",
+        "3 - 2",
+        "Tigre"
+      ],
+      [
+        "Lanús",
+        "2 - 1",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Barracas Central",
+        "0 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Aldosivi",
+        "1 - 0",
+        "Atlético Tucumán"
+      ]
+    ],
+    "Fecha 11": [
+      [
+        "Boca Juniors",
+        "3 - 0",
+        "Unión"
+      ],
+      [
+        "Independiente",
+        "1 - 4",
+        "Instituto"
+      ],
+      [
+        "Independiente Rivadavia",
+        "1 - 1",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Newell's Old Boys",
+        "0 - 0",
+        "Lanús"
+      ],
+      [
+        "Atlético Tucumán",
+        "2 - 3",
+        "Barracas Central"
+      ],
+      [
+        "Defensa y Justicia",
+        "3 - 0",
+        "San Lorenzo"
+      ],
+      [
+        "Argentinos Juniors",
+        "2 - 1",
+        "Tigre"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "1 - 2",
+        "Racing Club"
+      ],
+      [
+        "Huracán",
+        "1 - 0",
+        "Aldosivi"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 1",
+        "Belgrano"
+      ],
+      [
+        "Banfield",
+        "1 - 1",
+        "Rosario Central"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 2",
+        "Platense"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "3 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Deportivo Riestra",
+        "1 - 1",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 1",
+        "River Plate"
+      ]
+    ],
+    "Fecha 12": [
+      [
+        "Aldosivi",
+        "1 - 3",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Unión",
+        "0 - 2",
+        "Defensa y Justicia"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "1 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Instituto",
+        "2 - 2",
+        "Boca Juniors"
+      ],
+      [
+        "Barracas Central",
+        "2 - 0",
+        "Huracán"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "2 - 2",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "River Plate",
+        "1 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Tigre",
+        "1 - 2",
+        "Banfield"
+      ],
+      [
+        "Platense",
+        "1 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Rosario Central",
+        "5 - 0",
+        "Independiente Rivadavia"
+      ],
+      [
+        "San Lorenzo",
+        "1 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Talleres de Córdoba",
+        "0 - 0",
+        "Independiente"
+      ],
+      [
+        "Racing Club",
+        "0 - 2",
+        "Belgrano"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Lanús",
+        "2 - 0",
+        "Vélez Sarsfield"
+      ]
+    ],
+    "Fecha 13": [
+      [
+        "Huracán",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Boca Juniors",
+        "2 - 1",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Defensa y Justicia",
+        "0 - 1",
+        "Instituto"
+      ],
+      [
+        "Banfield",
+        "0 - 1",
+        "Argentinos Juniors"
+      ],
+      [
+        "Platense",
+        "0 - 1",
+        "Lanús"
+      ],
+      [
+        "Vélez Sarsfield",
+        "1 - 0",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Atlético Tucumán",
+        "2 - 3",
+        "Rosario Central"
+      ],
+      [
+        "Independiente Rivadavia",
+        "2 - 2",
+        "Tigre"
+      ],
+      [
+        "Estudiantes de Río Cuarto",
+        "2 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Belgrano",
+        "0 - 3",
+        "River Plate"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "1 - 2",
+        "San Lorenzo"
+      ],
+      [
+        "Racing Club",
+        "1 - 1",
+        "Independiente"
+      ],
+      [
+        "Newell's Old Boys",
+        "2 - 1",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 1",
+        "Barracas Central"
+      ],
+      [
+        "Deportivo Riestra",
+        "1 - 1",
+        "Unión"
+      ]
+    ],
+    "Fecha 14": [
+      [
+        "Gimnasia de Mendoza",
+        "1 - 2",
+        "Platense"
+      ],
+      [
+        "Tigre",
+        "0 - 1",
+        "Atlético Tucumán"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Banfield",
+        "1 - 1",
+        "Lanús"
+      ],
+      [
+        "Rosario Central",
+        "2 - 0",
+        "Huracán"
+      ],
+      [
+        "San Lorenzo",
+        "0 - 0",
+        "Newell's Old Boys"
+      ],
+      [
+        "Talleres de Córdoba",
+        "1 - 2",
+        "Defensa y Justicia"
+      ],
+      [
+        "Aldosivi",
+        "1 - 0",
+        "Belgrano"
+      ],
+      [
+        "Barracas Central",
+        "2 - 1",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "0 - 5",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Independiente",
+        "0 - 1",
+        "Boca Juniors"
+      ],
+      [
+        "River Plate",
+        "1 - 0",
+        "Racing Club"
+      ],
+      [
+        "Unión",
+        "3 - 1",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Instituto",
+        "1 - 0",
+        "Deportivo Riestra"
+      ],
+      [
+        "Argentinos Juniors",
+        "1 - 0",
+        "Independiente Rivadavia"
+      ]
+    ],
+    "Fecha 15": [
+      [
+        "Estudiantes de Río Cuarto",
+        "1 - 2",
+        "Gimnasia y Esgrima La Plata"
+      ],
+      [
+        "Huracán",
+        "0 - 2",
+        "Tigre"
+      ],
+      [
+        "Sarmiento de Junín",
+        "1 - 2",
+        "Rosario Central"
+      ],
+      [
+        "Racing Club",
+        "2 - 1",
+        "Aldosivi"
+      ],
+      [
+        "Vélez Sarsfield",
+        "2 - 2",
+        "San Lorenzo"
+      ],
+      [
+        "Estudiantes de La Plata",
+        "3 - 3",
+        "Instituto"
+      ],
+      [
+        "Deportivo Riestra",
+        "0 - 3",
+        "Talleres de Córdoba"
+      ],
+      [
+        "Belgrano",
+        "2 - 2",
+        "Barracas Central"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "River Plate"
+      ],
+      [
+        "Lanús",
+        "1 - 1",
+        "Gimnasia de Mendoza"
+      ],
+      [
+        "Newell's Old Boys",
+        "1 - 1",
+        "Unión"
+      ],
+      [
+        "Platense",
+        "2 - 0",
+        "Central Córdoba (Santiago del Estero)"
+      ],
+      [
+        "Atlético Tucumán",
+        "1 - 2",
+        "Argentinos Juniors"
+      ],
+      [
+        "Independiente Rivadavia",
+        "3 - 1",
+        "Banfield"
+      ],
+      [
+        "Defensa y Justicia",
+        "1 - 1",
+        "Independiente"
+      ]
+    ],
+    "Fecha 16": [
+      [
+        "Aldosivi",
+        "0 - 2",
+        "River Plate"
+      ],
+      [
+        "Gimnasia y Esgrima La Plata",
+        "2 - 1",
+        "Belgrano"
+      ],
+      [
+        "Banfield",
+        "2 - 2",
+        "Atlético Tucumán"
+      ],
+      [
+        "Barracas Central",
+        "2 - 0",
+        "Racing Club"
+      ],
+      [
+        "Independiente",
+        "2 - 1",
+        "Deportivo Riestra"
+      ],
+      [
+        "San Lorenzo",
+        "0 - 2",
+        "Platense"
+      ],
+      [
+        "Tigre",
+        "1 - 0",
+        "Sarmiento de Junín"
+      ],
+      [
+        "Unión",
+        "2 - 0",
+        "Vélez Sarsfield"
+      ],
+      [
+        "Argentinos Juniors",
+        "0 - 2",
+        "Huracán"
+      ],
+      [
+        "Boca Juniors",
+        "1 - 0",
+        "Defensa y Justicia"
+      ],
+      [
+        "Gimnasia de Mendoza",
+        "1 - 1",
+        "Independiente Rivadavia"
+      ],
+      [
+        "Rosario Central",
+        "2 - 0",
+        "Estudiantes de Río Cuarto"
+      ],
+      [
+        "Talleres de Córdoba",
+        "1 - 1",
+        "Estudiantes de La Plata"
+      ],
+      [
+        "Instituto",
+        "2 - 2",
+        "Newell's Old Boys"
+      ],
+      [
+        "Central Córdoba (Santiago del Estero)",
+        "1 - 1",
+        "Lanús"
+      ]
+    ]
+  }
+}
