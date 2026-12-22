@@ -10,6 +10,7 @@ body{margin:0;background:var(--fondo);color:var(--tinta);font:400 16px/1.4 Barlo
 header{background:var(--verde);color:#fff;border-bottom:5px solid var(--oro);padding:24px 16px 14px}
 header>*,main{max-width:1020px;margin-inline:auto}
 h1{font:700 3.2rem/1 "Barlow Condensed",sans-serif;margin-block:0 12px}
+[hidden]{display:none!important}
 nav{display:flex;gap:6px;flex-wrap:wrap}
 button,input{font:600 1rem Barlow,sans-serif;border:2px solid #fff;border-radius:6px;padding:7px 14px;background:transparent;color:#fff}
 button[aria-pressed=true]{background:var(--oro);border-color:var(--oro);color:#11231a}
@@ -30,19 +31,26 @@ aside h3{font-size:.95rem;color:var(--suave);margin:16px 0 4px}
 aside button{display:block;width:100%;text-align:left;border:0;padding:6px 8px;color:var(--tinta);font-weight:400}
 aside button[aria-pressed=true]{background:var(--verde);color:#fff}
 @media(max-width:800px){.cuerpo{grid-template-columns:1fr}aside{order:-1}}
+.tira{display:flex;flex-wrap:wrap;gap:12px;background:var(--carta);border-top:4px solid var(--oro);padding:12px;margin:8px 0}
+.tira h3{margin:0 0 4px;font-size:.85rem}.tira img{width:34px;height:34px;object-fit:contain;margin-right:4px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--carta);font-size:.9rem}
+th,td{padding:6px;text-align:center;border-bottom:1px solid var(--fondo)}td.n{text-align:left;white-space:nowrap}td img,.c img{width:20px;height:20px;object-fit:contain;vertical-align:middle;margin-right:6px}
+.cuadro{display:flex;gap:14px;overflow-x:auto}.ronda{display:flex;flex-direction:column;justify-content:space-around;gap:10px;min-width:190px}.ronda h3{text-align:center;margin:0}
+.c{background:var(--carta);border:2px solid var(--verde);border-radius:8px;padding:6px 8px}.c div{display:flex;justify-content:space-between;gap:8px}.gana{font-weight:700}
+select{font:inherit;padding:6px;margin-bottom:8px}
 </style></head><body>
-<header><h1>ZaFut</h1><nav>
+<header><h1><a href="#" style="color:inherit;text-decoration:none">ZaFut</a></h1><nav>
 <button data-d="ayer">Ayer</button><button data-d="hoy">Hoy</button><button data-d="mañana">Mañana</button><button id="vivo">En vivo</button>
 <input id="q" type="search" placeholder="Buscar equipo o torneo" aria-label="Buscar equipo o torneo">
 </nav></header>
-<div class="cuerpo"><main><p id="estado">Cargando partidos…</p><div id="lista"></div>
+<div class="cuerpo"><main><p id="estado">Cargando partidos…</p><div id="lista"></div><div id="detalle"></div>
 <p><small>Proyecto sin fines de lucro. Datos: <a href="https://www.promiedos.com.ar/">Promiedos</a>.</small></p></main>
 <aside><details id="menu"><summary>Ligas y copas</summary><div id="ligas"></div></details></aside></div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 let datos, dia="hoy", soloVivo=false, liga="";
 const PAISES={
-Argentina:"Liga Profesional:hc,Primera Nacional:ebj,Copa Argentina:gea,Copa de la Liga:hcbe,Primera B Metro:fahh,Federal A:fahi,Primera C:ffjb,Promocional Amateur:iage,Reserva:hhbc,Liga Femenina:gcce,Copa de la Liga Reserva:hgee",
+Argentina:"Liga Profesional:hc,Primera Nacional:ebj,Copa Argentina:gea,Primera B Metro:fahh,Federal A:fahi,Primera C:ffjb",
 Internacional:"Copa Libertadores:bac,Copa Sudamericana:dij,Champions League:fhc,Europa League:fhd,Conference League:hgif,Copa Intercontinental:icgi,Mundial de Clubes:fajg,Concacaf Champions:bhb",
 Inglaterra:"Premier League:h,FA Cup:i,Carabao Cup:j",
 España:"La Liga:bb,Copa del Rey:bd,Supercopa:bf",
@@ -58,13 +66,49 @@ Selecciones:"Mundial:fjda,Copa América:fjf,Eurocopa:gdbg,Nations League:habg,El
 $("#ligas").innerHTML='<button data-l="">Todas</button>'+Object.entries(PAISES).map(([p,s])=>`<h3>${p}</h3>`+s.split(",").map(x=>{const [n,id]=x.split(":");return `<button data-l="${id}">${n}</button>`}).join("")).join("");
 $("#menu").open=matchMedia("(min-width:801px)").matches;
 const equipo=(t,antes)=>{const n=esc(t.short_name||t.name), i=`<img alt="" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1" onerror="this.remove()">`;return `<span>${antes?n+i:i+n}</span>`};
+const img=t=>`<img alt="" title="${esc(t.name)}" src="https://api.promiedos.com.ar/images/team/${encodeURIComponent(t.id)}/1">`;
+const fila=g=>{const e=g.status?.enum;return `<div class="p ${e===2?"vivo":""}">${equipo(g.teams[0],true)}<div class="m">${g.scores?g.scores.join(" - "):"vs"}<small>${esc(e===2?g.game_time_to_display:g.start_time)}</small></div>${equipo(g.teams[1])}</div>`};
+const tabla=(nombre,t)=>`<h2>${esc(nombre)}</h2><div class="scroll"><table><tr><th>#</th><th></th>${t.columns.map(c=>`<th>${esc(c.title)}</th>`).join("")}</tr>${t.rows.map(r=>{const o=r.entity.object;return `<tr><td style="border-left:5px solid ${esc(r.destination_color||"transparent")}">${r.num}</td><td class="n">${img(o.team||o)}${esc(o.name)}</td>${r.values.map(v=>`<td>${esc(v.value)}</td>`).join("")}</tr>`}).join("")}</table></div>`;
+const RONDAS=[/64/,/32/,/16|dieciseis/i,/octavos|8vos/i,/cuartos|4tos/i,/semi/i,/tercer|3er|3[º°]/i,/\bfinal\b/i];
+const ronda=n=>/fecha/i.test(n)?-1:RONDAS.findIndex(r=>r.test(n));
+function llaves(games){
+  const m={};
+  for(const g of games){const k=g.teams.map(t=>t.id).sort().join();const c=m[k]??={t:g.teams,goles:{},idas:{},fin:true};
+    g.teams.forEach((t,i)=>{if(g.scores){c.goles[t.id]=(c.goles[t.id]||0)+g.scores[i];(c.idas[t.id]??=[]).push(g.scores[i])}});
+    if(g.status?.enum!==3)c.fin=false;else if(g.winner>0)c.pasa=g.teams[g.winner-1]?.id}
+  return Object.values(m).map(c=>{const [a,b]=c.t,d=(c.goles[a.id]||0)-(c.goles[b.id]||0);c.ganador=c.fin?(d>0?a:d<0?b:c.t.find(t=>t.id===c.pasa)):null;return c});
+}
+let cache={}, fecha=null;
+async function verLiga(){
+  const id=liga;
+  try{const r=await fetch(`liga/${id}.json?${Date.now()}`);if(!r.ok)throw 0;cache=await r.json()}catch{$("#detalle").innerHTML="<p>Todavía no hay datos de este torneo.</p>";return}
+  if(id!==liga)return;
+  const d=cache, etapas=(d.games?.filters||[]).filter(f=>f.key!=="latest"), grupos=(d.tables_groups||[]).flatMap(g=>g.tables.map(t=>({...t,titulo:`${g.name} ${t.name}`})));
+  const todos=etapas.flatMap(f=>f.games||[]), cuadro=etapas.filter(f=>ronda(f.name)>=0).sort((a,b)=>ronda(a.name)-ronda(b.name));
+  const final=cuadro.find(f=>ronda(f.name)===7);
+  let campeon=final&&llaves(final.games||[])[0]?.ganador, rotulo="Campeón";
+  if(!final&&grupos.length===1){campeon=grupos[0].table.rows[0]?.entity.object;if(!todos.length||todos.some(g=>g.status?.enum!==3))rotulo="Puntero"}
+  const zonas={};
+  for(const {table:t} of grupos)for(const z of t.destinations||[])(zonas[z.name]??=[]).push(...t.rows.filter(r=>r.destination_color===z.color).map(r=>r.entity.object));
+  const equipos=new Map([...todos.flatMap(g=>g.teams),...grupos.flatMap(g=>g.table.rows.map(r=>r.entity.object))].map(t=>[t.id,t]));
+  if(!etapas.some(f=>f.key===fecha))fecha=(etapas.find(f=>f.selected)||etapas.at(-1))?.key;
+  $("#detalle").innerHTML=`<h2>${esc(d.league?.name)}</h2><div class="tira"><div><h3>${rotulo}</h3>${campeon?img(campeon)+esc(campeon.name):"Por definirse"}</div>${Object.entries(zonas).map(([n,ts])=>`<div><h3>${esc(n)}</h3>${ts.map(img).join("")}</div>`).join("")}</div>`
+  +(cuadro.length?`<h2>Cuadro</h2><div class="cuadro">${cuadro.map(f=>`<div class="ronda"><h3>${esc(f.name)}</h3>${llaves(f.games||[]).map(c=>`<div class="c">${c.t.map(t=>`<div class="${c.ganador?.id===t.id?"gana":""}"><span>${img(t)}${esc(t.short_name||t.name)}</span><span>${(c.idas[t.id]||[]).join(" ")}</span></div>`).join("")}</div>`).join("")}</div>`).join("")}</div>`:"")
+  +grupos.map(g=>tabla(g.titulo,g.table)).join("")
+  +(etapas.length?`<h2>Partidos</h2><select id="fecha" aria-label="Elegir fecha o ronda">${etapas.map(f=>`<option value="${esc(f.key)}" ${f.key===fecha?"selected":""}>${esc(f.name)}</option>`).join("")}</select>${(etapas.find(f=>f.key===fecha).games||[]).map(fila).join("")}`:"")
+  +(d.players_statistics?.tables||[]).map(t=>tabla(t.name,t.table)).join("")
+  +`<h2>Equipos</h2><div class="tira">${[...equipos.values()].map(t=>`<div>${img(t)}${esc(t.name)}</div>`).join("")}</div>`;
+  if($("#fecha"))$("#fecha").onchange=e=>{fecha=e.target.value;verLiga()};
+}
 function pintar(){
   document.querySelectorAll("[data-d]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===dia));
   $("#vivo").setAttribute("aria-pressed",soloVivo);
   document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===liga));
+  document.querySelector("nav").hidden=!!liga;$("#estado").hidden=$("#lista").hidden=!!liga;$("#detalle").hidden=!liga;
+  if(liga)return;
   if(!datos)return;
   const q=$("#q").value.toLowerCase();
-  $("#lista").innerHTML=datos.dias[dia].filter(l=>!liga||l.id===liga).map(l=>{
+  $("#lista").innerHTML=datos.dias[dia].map(l=>{
     const ps=(l.games||[]).filter(g=>(!soloVivo||g.status?.enum===2)&&`${l.name} ${g.teams.map(t=>t.name).join(" ")}`.toLowerCase().includes(q));
     return ps.length?`<h2>${esc(l.name)}</h2>`+ps.map(g=>{
       const e=g.status?.enum, marca=g.scores?g.scores.join(" - "):esc((g.start_time||"").split(" ")[1]||"vs");
@@ -80,6 +124,7 @@ async function cargar(){
 document.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{dia=b.dataset.d;pintar()});
 $("#vivo").onclick=()=>{soloVivo=!soloVivo;pintar()};
 $("#q").oninput=pintar;
-document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{liga=b.dataset.l;if(!matchMedia("(min-width:801px)").matches)$("#menu").open=false;pintar()});
-pintar();cargar();setInterval(cargar,60000);
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{location.hash=b.dataset.l;if(!matchMedia("(min-width:801px)").matches)$("#menu").open=false;pintar()});
+function ir(){liga=location.hash.slice(1);fecha=null;$("#detalle").innerHTML="<p>Cargando…</p>";pintar();if(liga)verLiga();scrollTo(0,0)}
+onhashchange=ir;ir();cargar();setInterval(()=>{cargar();if(liga)verLiga()},60000);
 </script></body></html>
