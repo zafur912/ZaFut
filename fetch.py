@@ -119,6 +119,63 @@ def primera_web():
         return None
 
 
+# Las ediciones cerradas se guardan aparte de los datos de la temporada vigente.
+CIERRE_2026 = {'hc','ebj','fahh','fahi','ffjb','gea','bbd','bbf','gbh','gcb','gca','bae','bac','dij'}
+
+def anio_liga(d):
+    l = d.get('league') or {}
+    textos = [l.get('name'), l.get('season'), d.get('season')]
+    textos += [g.get('name') for g in d.get('tables_groups') or []]
+    for g in d.get('tables_groups') or []:
+        textos.extend(t.get('name') for t in g.get('tables') or [])
+    s = ' '.join(str(t) for t in textos if t is not None)
+    years = [int(n) for n in re.findall(r'\b20\d{2}\b', s)]
+    return max(years, default=None)
+
+
+def fecha_anios(d):
+    return {int(y) for f in (d.get('games') or {}).get('filters') or []
+            for g in f.get('games') or []
+            for y in re.findall(r'\b20\d{2}\b', str(g.get('start_time') or g.get('date') or ''))}
+
+
+def archivar_liga(i, d=None):
+    if i not in CIERRE_2026:
+        return
+    f = CACHE / 'ediciones' / '2026' / f'{i}.json'
+    previo = leer(f)
+    if d:
+        year = anio_liga(d)
+        fechas = fecha_anios(d)
+        cambios = (leer(ROOT / 'datos' / 'temporadas.json') or {}).get('movimientos', {}).get(i, {})
+        import unicodedata
+        def clave(n):
+            return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', str(n or '')).encode('ascii', 'ignore').decode().lower())
+        clubes = set()
+        for g in d.get('tables_groups') or []:
+            for t in g.get('tables') or []:
+                for r in (t.get('table') or {}).get('rows') or []:
+                    o = (r.get('entity') or {}).get('object') or r.get('team') or {}
+                    o = o.get('team') or o
+                    clubes.update(clave(o.get(k)) for k in ('name','short_name'))
+        # La presencia de ambos ascendidos de 2026 en la división que dejaron
+        # sirve como huella cuando Promiedos no incluye año en la respuesta.
+        ascensos = [clave(n) for n in cambios.get('ascendidos', [])]
+        huella = bool(ascensos) and all(n in clubes for n in ascensos)
+        valido = primera_verificada(d) if i == 'hc' else (year == 2026 or (year is None and (fechas == {2026} or (not fechas and huella and dt.date.today().year == 2026))))
+        # No se archivan datos de otra edición aunque tengan la misma ID de torneo.
+        if valido and 2027 not in fechas:
+            def riqueza(x):
+                if not x:
+                    return -1
+                return sum(len(e.get('games') or []) for e in (x.get('games') or {}).get('filters') or [])
+            if riqueza(d) >= riqueza(previo):
+                escribir(f, d)
+                previo = d
+    if previo:
+        escribir(SITE / 'ediciones' / '2026' / f'{i}.json', previo)
+
+
 def liga(i):
     d, origen, fecha = pedir(f"league/tables_and_fixtures/{i}", 0 if i == "hc" else 240, lambda x: liga_valida(x, i))
     if i == "hc" and dt.date.today().year == 2026 and (not d or not primera_verificada(d)):
@@ -127,6 +184,7 @@ def liga(i):
             d, origen, fecha = alternativo, "web", ahora()
     if not d:
         print(f"Liga {i}: no hay datos", flush=True)
+        archivar_liga(i)
         return
     etapas = (d.get("games") or {}).get("filters") or []
     actual = next((n for n, e in enumerate(etapas) if e.get("selected")), -9)
@@ -147,6 +205,7 @@ def liga(i):
             e["_cacheado"] = True
     d["_zafut"] = {"origen": origen, "descargado": fecha, "cacheado": origen == "respaldo"}
     escribir(SITE / "liga" / f"{i}.json", d)
+    archivar_liga(i, d)
 
 
 def ids_ligas():
